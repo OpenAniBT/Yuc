@@ -674,11 +674,11 @@
       "title": "新番卫星观测站",
       "jsonPath": "pages/new.json",
       "rawHtmlPath": "raw/new.html",
-      "htmlSha256": "81b00ed3e836c52b6c90ae7a8c9dc82b287f38e8aac646e3fa9bc88c93724e85",
+      "htmlSha256": "f16a312735df131260a0dc7bdcf06a6b01a3a730eda53a7969e1c28f6f4aef1f",
       "counts": {
         "introductions": 0,
         "lineup": 0,
-        "previews": 149,
+        "previews": 158,
         "specials": 0,
         "movies": 0
       },
@@ -691,12 +691,12 @@
       "title": "Movie/OVA/OAD/SP etc.",
       "jsonPath": "pages/sp.json",
       "rawHtmlPath": "raw/sp.html",
-      "htmlSha256": "3f80ecddb297e8affc643a9e9b121d0448c7289f52e28defb8e091bcb505c752",
+      "htmlSha256": "1e8089c29374b07fc73d792c51fd0ff3d736bcfcd65f03fce6af783869ea58ea",
       "counts": {
         "introductions": 0,
         "lineup": 0,
         "previews": 0,
-        "specials": 366,
+        "specials": 367,
         "movies": 0
       },
       "warnings": []
@@ -705,8 +705,8 @@
   "totals": {
     "introductions": 1637,
     "lineup": 1174,
-    "previews": 173,
-    "specials": 366,
+    "previews": 182,
+    "specials": 367,
     "movies": 76
   }
 }
