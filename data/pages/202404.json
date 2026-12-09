@@ -4,20 +4,20 @@
   "source": {
     "url": "https://yuc.wiki/202404/",
     "httpStatus": 200,
-    "retrievedAt": "2026-09-18T02:27:00+00:00",
-    "etag": "\"6aa84f0e-29cc8\"",
-    "lastModified": "Mon, 14 Sep 2026 19:46:22 GMT",
+    "retrievedAt": "2026-12-09T11:20:30+00:00",
+    "etag": "\"6b186ec7-29d4c\"",
+    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
-      "route": "github-pages",
-      "connectAddress": "185.199.108.153"
+      "route": "dns",
+      "connectAddress": null
     },
     "pageId": "202404",
     "pageType": "quarter",
     "quarterCode": "202404",
     "rawHtmlPath": "raw/202404.html",
-    "htmlSha256": "224db624f3bab1f5d55f5255adb6066352d5b3ea0da67f9cb025421b1b1b9313"
+    "htmlSha256": "67482271bd470fb9a6352dafb6ad6bb6621cf462ec1554095631485e568ca9f7"
   },
   "title": "2024年4月新番表",
   "metadata": [

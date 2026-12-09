@@ -4,9 +4,9 @@
   "source": {
     "url": "https://yuc.wiki/sp/",
     "httpStatus": 200,
-    "retrievedAt": "2026-12-05T20:29:13+00:00",
-    "etag": "\"6b1438ba-36481\"",
-    "lastModified": "Sat, 05 Dec 2026 16:15:54 GMT",
+    "retrievedAt": "2026-12-09T11:20:41+00:00",
+    "etag": "\"6b186ec7-36505\"",
+    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
@@ -17,7 +17,7 @@
     "pageType": "special",
     "quarterCode": null,
     "rawHtmlPath": "raw/sp.html",
-    "htmlSha256": "1e8089c29374b07fc73d792c51fd0ff3d736bcfcd65f03fce6af783869ea58ea"
+    "htmlSha256": "d0134000ae79a173bd021953ca68cc64190bd05d9e1871d8d43dfb2eef22aa93"
   },
   "title": "Movie/OVA/OAD/SP etc.",
   "metadata": [

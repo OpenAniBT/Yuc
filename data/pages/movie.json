@@ -4,20 +4,20 @@
   "source": {
     "url": "https://yuc.wiki/movie/",
     "httpStatus": 200,
-    "retrievedAt": "2026-09-18T02:27:11+00:00",
-    "etag": "\"6aa84f0e-10023\"",
-    "lastModified": "Mon, 14 Sep 2026 19:46:22 GMT",
+    "retrievedAt": "2026-12-09T11:20:40+00:00",
+    "etag": "\"6b186ec7-100a7\"",
+    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
-      "route": "github-pages",
-      "connectAddress": "185.199.108.153"
+      "route": "dns",
+      "connectAddress": null
     },
     "pageId": "movie",
     "pageType": "movie",
     "quarterCode": null,
     "rawHtmlPath": "raw/movie.html",
-    "htmlSha256": "bbc2c0d9d65720c720f80677502ef26dfdd2bdc797e7b1d5f796bc13c8d6367b"
+    "htmlSha256": "34c9661b7d55ade6f7ca2e9a8b1ec32c8777b6cce9c0ae4ad78e4948ffb9c802"
   },
   "title": "日本动画电影-内地院线档期",
   "metadata": [

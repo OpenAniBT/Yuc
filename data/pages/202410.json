@@ -4,20 +4,20 @@
   "source": {
     "url": "https://yuc.wiki/202410/",
     "httpStatus": 200,
-    "retrievedAt": "2026-09-18T02:27:02+00:00",
-    "etag": "\"6aa84f0e-30b4e\"",
-    "lastModified": "Mon, 14 Sep 2026 19:46:22 GMT",
+    "retrievedAt": "2026-12-09T11:20:32+00:00",
+    "etag": "\"6b186ec7-30bd2\"",
+    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
-      "route": "github-pages",
-      "connectAddress": "185.199.108.153"
+      "route": "dns",
+      "connectAddress": null
     },
     "pageId": "202410",
     "pageType": "quarter",
     "quarterCode": "202410",
     "rawHtmlPath": "raw/202410.html",
-    "htmlSha256": "e5ca0b986707999afdcb9f6ba54821e23ff27af69129a75748778e5500d6d188"
+    "htmlSha256": "11e9e5edfceed119fb5cfefbd1e33f515a7b4074fcb37cf45d8d50f508166b72"
   },
   "title": "2024年10月新番表",
   "metadata": [

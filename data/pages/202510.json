@@ -4,20 +4,20 @@
   "source": {
     "url": "https://yuc.wiki/202510/",
     "httpStatus": 200,
-    "retrievedAt": "2026-09-18T02:27:06+00:00",
-    "etag": "\"6aa84f0e-2a97f\"",
-    "lastModified": "Mon, 14 Sep 2026 19:46:22 GMT",
+    "retrievedAt": "2026-12-09T11:20:35+00:00",
+    "etag": "\"6b186ec7-2aa03\"",
+    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
-      "route": "github-pages",
-      "connectAddress": "185.199.108.153"
+      "route": "dns",
+      "connectAddress": null
     },
     "pageId": "202510",
     "pageType": "quarter",
     "quarterCode": "202510",
     "rawHtmlPath": "raw/202510.html",
-    "htmlSha256": "604b44eda84d5dcc2e9e1145368e09fbc02b3d34dca5b7423d832f034f9d4f75"
+    "htmlSha256": "d81480193e548010beccfd4b4361b82b32564558b7581eb9af2fac983105edf8"
   },
   "title": "2025年10月新番表",
   "metadata": [

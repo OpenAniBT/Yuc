@@ -4,20 +4,20 @@
   "source": {
     "url": "https://yuc.wiki/202101/",
     "httpStatus": 200,
-    "retrievedAt": "2026-09-18T02:26:50+00:00",
-    "etag": "\"6aa84f0e-1cd7f\"",
-    "lastModified": "Mon, 14 Sep 2026 19:46:22 GMT",
+    "retrievedAt": "2026-12-09T11:20:21+00:00",
+    "etag": "\"6b186ec7-1ce03\"",
+    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
-      "route": "github-pages",
-      "connectAddress": "185.199.108.153"
+      "route": "dns",
+      "connectAddress": null
     },
     "pageId": "202101",
     "pageType": "quarter",
     "quarterCode": "202101",
     "rawHtmlPath": "raw/202101.html",
-    "htmlSha256": "b7e783f1fef5132fc0a63d7b5ef86a9e0b2ffc574a7b20b62e10a48bd802000c"
+    "htmlSha256": "331d71ed50b7caa14d5dbe8eb1a85ae0e56db260ea9cdbe45b11fb04506981b2"
   },
   "title": "2021年1月新番表",
   "metadata": [

@@ -4,20 +4,20 @@
   "source": {
     "url": "https://yuc.wiki/202110/",
     "httpStatus": 200,
-    "retrievedAt": "2026-09-18T02:26:52+00:00",
-    "etag": "\"6aa84f0e-1a77d\"",
-    "lastModified": "Mon, 14 Sep 2026 19:46:22 GMT",
+    "retrievedAt": "2026-12-09T11:20:22+00:00",
+    "etag": "\"6b186ec7-1a801\"",
+    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
-      "route": "github-pages",
-      "connectAddress": "185.199.108.153"
+      "route": "dns",
+      "connectAddress": null
     },
     "pageId": "202110",
     "pageType": "quarter",
     "quarterCode": "202110",
     "rawHtmlPath": "raw/202110.html",
-    "htmlSha256": "46221d52ac2e262399a74d0c22f8d0ba8284d1b45038dd794341bef7b9dd76ad"
+    "htmlSha256": "af72015279629dc8fd9990adecc5b0ea37f4bb2316f864f21cdba98756d466c5"
   },
   "title": "2021年10月新番表",
   "metadata": [

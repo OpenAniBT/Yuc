@@ -4,20 +4,20 @@
   "source": {
     "url": "https://yuc.wiki/202001/",
     "httpStatus": 200,
-    "retrievedAt": "2026-09-18T02:26:48+00:00",
-    "etag": "\"6aa84f0e-1a2c1\"",
-    "lastModified": "Mon, 14 Sep 2026 19:46:22 GMT",
+    "retrievedAt": "2026-12-09T11:20:19+00:00",
+    "etag": "\"6b186ec7-1a345\"",
+    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
-      "route": "github-pages",
-      "connectAddress": "185.199.108.153"
+      "route": "dns",
+      "connectAddress": null
     },
     "pageId": "202001",
     "pageType": "quarter",
     "quarterCode": "202001",
     "rawHtmlPath": "raw/202001.html",
-    "htmlSha256": "c03bab831bca09253340a340d8380debf418408f80af477681311622d83160d1"
+    "htmlSha256": "50ac0fc20a7bdfc1cafb845344b11ee1ce450e08ea2538f538ceae8d5a561188"
   },
   "title": "2020年1月新番表",
   "metadata": [

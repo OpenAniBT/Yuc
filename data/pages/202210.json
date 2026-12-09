@@ -4,20 +4,20 @@
   "source": {
     "url": "https://yuc.wiki/202210/",
     "httpStatus": 200,
-    "retrievedAt": "2026-09-18T02:26:55+00:00",
-    "etag": "\"6aa84f0e-28bd4\"",
-    "lastModified": "Mon, 14 Sep 2026 19:46:22 GMT",
+    "retrievedAt": "2026-12-09T11:20:25+00:00",
+    "etag": "\"6b186ec7-28c58\"",
+    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
-      "route": "github-pages",
-      "connectAddress": "185.199.108.153"
+      "route": "dns",
+      "connectAddress": null
     },
     "pageId": "202210",
     "pageType": "quarter",
     "quarterCode": "202210",
     "rawHtmlPath": "raw/202210.html",
-    "htmlSha256": "1af043d4defe873009325042f3d68a2cbc5b25bc8980eaf5e28229ede7d9c2c8"
+    "htmlSha256": "08334064958577104533665794b839dc2529ca82908cdc45d098e1de03aa592c"
   },
   "title": "2022年10月新番表",
   "metadata": [

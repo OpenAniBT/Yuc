@@ -4,20 +4,20 @@
   "source": {
     "url": "https://yuc.wiki/201910/",
     "httpStatus": 200,
-    "retrievedAt": "2026-09-18T02:26:48+00:00",
-    "etag": "\"6aa84f0e-1b40b\"",
-    "lastModified": "Mon, 14 Sep 2026 19:46:22 GMT",
+    "retrievedAt": "2026-12-09T11:20:18+00:00",
+    "etag": "\"6b186ec7-1b48f\"",
+    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
-      "route": "github-pages",
-      "connectAddress": "185.199.108.153"
+      "route": "dns",
+      "connectAddress": null
     },
     "pageId": "201910",
     "pageType": "quarter",
     "quarterCode": "201910",
     "rawHtmlPath": "raw/201910.html",
-    "htmlSha256": "9cc8e7ed072bf95de1c70552b10f7ae8d6b9c5186edc66427e014c0a933d86d1"
+    "htmlSha256": "ab78389e7212c30d8d9dab562e390fcd5468e51873560dda802ffefcb471d9be"
   },
   "title": "2019年10月新番表",
   "metadata": [

@@ -4,9 +4,9 @@
   "source": {
     "url": "https://yuc.wiki/202607/",
     "httpStatus": 200,
-    "retrievedAt": "2026-11-08T13:24:05+00:00",
-    "etag": "\"6af04d3b-30800\"",
-    "lastModified": "Sun, 08 Nov 2026 10:21:47 GMT",
+    "retrievedAt": "2026-12-09T11:20:37+00:00",
+    "etag": "\"6b186ec7-30884\"",
+    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
@@ -17,7 +17,7 @@
     "pageType": "quarter",
     "quarterCode": "202607",
     "rawHtmlPath": "raw/202607.html",
-    "htmlSha256": "654e66ce3a21a0861a9b20c94f1310b810fcde5f468dbfa5c3a8048cc23f2797"
+    "htmlSha256": "83ff3d17f56e407c7a7140c138e9c1a358fa46658168b1c7b845aed71a8edc00"
   },
   "title": "2026年7月新番表",
   "metadata": [

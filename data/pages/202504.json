@@ -4,20 +4,20 @@
   "source": {
     "url": "https://yuc.wiki/202504/",
     "httpStatus": 200,
-    "retrievedAt": "2026-09-18T02:27:04+00:00",
-    "etag": "\"6aa84f0e-2df04\"",
-    "lastModified": "Mon, 14 Sep 2026 19:46:22 GMT",
+    "retrievedAt": "2026-12-09T11:20:33+00:00",
+    "etag": "\"6b186ec7-2df88\"",
+    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
-      "route": "github-pages",
-      "connectAddress": "185.199.108.153"
+      "route": "dns",
+      "connectAddress": null
     },
     "pageId": "202504",
     "pageType": "quarter",
     "quarterCode": "202504",
     "rawHtmlPath": "raw/202504.html",
-    "htmlSha256": "ca18ed4de21cecbc320414254b895d238610f819014d7def543fe435ccc327af"
+    "htmlSha256": "c607bdbd7c645ddf15fb8668a00929fbec5bcad23f1e3114b4714df25d940367"
   },
   "title": "2025年4月新番表",
   "metadata": [

@@ -4,20 +4,20 @@
   "source": {
     "url": "https://yuc.wiki/202301/",
     "httpStatus": 200,
-    "retrievedAt": "2026-09-18T02:26:56+00:00",
-    "etag": "\"6aa84f0e-2cc8f\"",
-    "lastModified": "Mon, 14 Sep 2026 19:46:22 GMT",
+    "retrievedAt": "2026-12-09T11:20:25+00:00",
+    "etag": "\"6b186ec7-2cd13\"",
+    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
-      "route": "github-pages",
-      "connectAddress": "185.199.108.153"
+      "route": "dns",
+      "connectAddress": null
     },
     "pageId": "202301",
     "pageType": "quarter",
     "quarterCode": "202301",
     "rawHtmlPath": "raw/202301.html",
-    "htmlSha256": "00b76439ae74f831da0562d439251ad3a7fcd89cd1d23367cd77c07135b0f1f2"
+    "htmlSha256": "fe3a9901cc760d5b09b3dc730228fc16220930e3fae2f3fee45dc7fdc30a6aa3"
   },
   "title": "2023年1月新番表",
   "metadata": [

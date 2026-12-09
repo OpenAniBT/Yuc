@@ -4,20 +4,20 @@
   "source": {
     "url": "https://yuc.wiki/202201/",
     "httpStatus": 200,
-    "retrievedAt": "2026-09-18T02:26:53+00:00",
-    "etag": "\"6aa84f0e-17475\"",
-    "lastModified": "Mon, 14 Sep 2026 19:46:22 GMT",
+    "retrievedAt": "2026-12-09T11:20:23+00:00",
+    "etag": "\"6b186ec7-174f9\"",
+    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
-      "route": "github-pages",
-      "connectAddress": "185.199.108.153"
+      "route": "dns",
+      "connectAddress": null
     },
     "pageId": "202201",
     "pageType": "quarter",
     "quarterCode": "202201",
     "rawHtmlPath": "raw/202201.html",
-    "htmlSha256": "16f877847475ed4c6ac98a94823f99c9ce33e1c2d3e26266b5403e939413a45e"
+    "htmlSha256": "ac7f87c17832835769ca720a9770671710cf12355d0c9821b7c9ee27366583ae"
   },
   "title": "2022年1月新番表",
   "metadata": [

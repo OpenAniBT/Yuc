@@ -4,20 +4,20 @@
   "source": {
     "url": "https://yuc.wiki/202007/",
     "httpStatus": 200,
-    "retrievedAt": "2026-09-18T02:26:49+00:00",
-    "etag": "\"6aa84f0e-f12e\"",
-    "lastModified": "Mon, 14 Sep 2026 19:46:22 GMT",
+    "retrievedAt": "2026-12-09T11:20:20+00:00",
+    "etag": "\"6b186ec7-f1b2\"",
+    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
-      "route": "github-pages",
-      "connectAddress": "185.199.108.153"
+      "route": "dns",
+      "connectAddress": null
     },
     "pageId": "202007",
     "pageType": "quarter",
     "quarterCode": "202007",
     "rawHtmlPath": "raw/202007.html",
-    "htmlSha256": "c96019d8cce200b66d4f9eee9c5354af128c30880425e95276391940ad80a09c"
+    "htmlSha256": "2bba8d1723f29d0ae50559211f2a0885f9775ef0284ee242b168ba8d636af60e"
   },
   "title": "2020年7月新番表",
   "metadata": [

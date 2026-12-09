@@ -4,20 +4,20 @@
   "source": {
     "url": "https://yuc.wiki/202507/",
     "httpStatus": 200,
-    "retrievedAt": "2026-09-18T02:27:05+00:00",
-    "etag": "\"6aa84f0e-3140e\"",
-    "lastModified": "Mon, 14 Sep 2026 19:46:22 GMT",
+    "retrievedAt": "2026-12-09T11:20:34+00:00",
+    "etag": "\"6b186ec7-31492\"",
+    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
-      "route": "github-pages",
-      "connectAddress": "185.199.108.153"
+      "route": "dns",
+      "connectAddress": null
     },
     "pageId": "202507",
     "pageType": "quarter",
     "quarterCode": "202507",
     "rawHtmlPath": "raw/202507.html",
-    "htmlSha256": "faf7ed7719746fb294e646e04b5e7b4786a7ccd57921a52134f90cb113351d3a"
+    "htmlSha256": "2c1b9f5ac711e320f650d163cb9364e4e8efe87c6e00d2c9a2db18fecfe1b5a8"
   },
   "title": "2025年7月新番表",
   "metadata": [
