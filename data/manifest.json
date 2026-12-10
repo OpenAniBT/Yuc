@@ -641,9 +641,9 @@
       "title": "2027年1月新番表",
       "jsonPath": "pages/202701.json",
       "rawHtmlPath": "raw/202701.html",
-      "htmlSha256": "e4fce7881c4ccbde259a82d93208b210c780cd28a586a8929e774aadfb8b412f",
+      "htmlSha256": "c86d5f0540c9bd638afd5f6e26c26d4fedfb099fde9f4dfec9201c108192075c",
       "counts": {
-        "introductions": 64,
+        "introductions": 63,
         "lineup": 0,
         "previews": 11,
         "specials": 0,
@@ -721,7 +721,7 @@
     }
   ],
   "totals": {
-    "introductions": 1701,
+    "introductions": 1700,
     "lineup": 1174,
     "previews": 132,
     "specials": 367,
