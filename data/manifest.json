@@ -111,9 +111,9 @@
     {
       "url": "https://yuc.wiki/",
       "httpStatus": 200,
-      "retrievedAt": "2026-12-09T11:20:14+00:00",
-      "etag": "\"6b186ec7-71c7\"",
-      "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
+      "retrievedAt": "2026-12-10T03:00:02+00:00",
+      "etag": "\"6b196165-71c7\"",
+      "lastModified": "Wed, 09 Dec 2026 14:10:45 GMT",
       "contentType": "text/html; charset=utf-8",
       "transport": {
         "tlsVerified": true,
@@ -121,7 +121,7 @@
         "connectAddress": null
       },
       "path": "raw/discovery/homepage.html",
-      "sha256": "f831be6c2a420b38aadcf1db8be23352f7f42e3464c44d0abc29ac4fd10ec8be"
+      "sha256": "542fbc0488ffd388208bd831a180c5f72d58d88aa610167dd6aa75bec7b17864"
     },
     {
       "path": "raw/discovery/robots.txt",
@@ -641,11 +641,11 @@
       "title": "2027年1月新番表",
       "jsonPath": "pages/202701.json",
       "rawHtmlPath": "raw/202701.html",
-      "htmlSha256": "8c3c2ac6b9f5e68673d63d0bb326cb914d18194ebcd622546c5c9f675270bdcc",
+      "htmlSha256": "e4fce7881c4ccbde259a82d93208b210c780cd28a586a8929e774aadfb8b412f",
       "counts": {
         "introductions": 64,
         "lineup": 0,
-        "previews": 0,
+        "previews": 11,
         "specials": 0,
         "movies": 0
       },
@@ -658,7 +658,7 @@
       "title": "長門番堂\nYuc's Anime List",
       "jsonPath": "pages/index.json",
       "rawHtmlPath": "raw/index.html",
-      "htmlSha256": "10b3f8f0eed1e0e6dad77123772b0d9bcac1c17fbd7556e42606bb5fada35aef",
+      "htmlSha256": "b83e578f59f8db3ea6210ab41f34fb39563629b15fa51bfbe606c91f8c84e531",
       "counts": {
         "introductions": 0,
         "lineup": 0,
@@ -692,7 +692,7 @@
       "title": "新番卫星观测站",
       "jsonPath": "pages/new.json",
       "rawHtmlPath": "raw/new.html",
-      "htmlSha256": "88f146562770a1ef6f6c3a4c93f818202cf1de56ec432e7adc631907e7745164",
+      "htmlSha256": "3c9d243a7827c5b53d0816189f75a59a1e2bc595cb5dbcc61384d6afce412029",
       "counts": {
         "introductions": 0,
         "lineup": 0,
@@ -723,7 +723,7 @@
   "totals": {
     "introductions": 1701,
     "lineup": 1174,
-    "previews": 121,
+    "previews": 132,
     "specials": 367,
     "movies": 76
   }
