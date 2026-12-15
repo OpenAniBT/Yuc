@@ -4,9 +4,9 @@
   "source": {
     "url": "https://yuc.wiki/new/",
     "httpStatus": 200,
-    "retrievedAt": "2026-12-10T03:01:08+00:00",
-    "etag": "\"6b196165-10f7a\"",
-    "lastModified": "Wed, 09 Dec 2026 14:10:45 GMT",
+    "retrievedAt": "2026-12-15T13:56:29+00:00",
+    "etag": "\"6b2144e3-12227\"",
+    "lastModified": "Tue, 15 Dec 2026 13:47:15 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
@@ -17,7 +17,7 @@
     "pageType": "upcoming",
     "quarterCode": null,
     "rawHtmlPath": "raw/new.html",
-    "htmlSha256": "3c9d243a7827c5b53d0816189f75a59a1e2bc595cb5dbcc61384d6afce412029"
+    "htmlSha256": "8f04aee5309613a8a392c71b8a81036356e235fb9947cf7aae107ca247e54f82"
   },
   "title": "新番卫星观测站",
   "metadata": [
@@ -42,7 +42,7 @@
     },
     {
       "name": "description",
-      "content": "即将着陆　[春季档] (2027年4月±)        原创2027春          机动战士高达RGXARX-ZERO       原创2027春          LONA       漫改2027春          神乐钵       漫改2027春          幼儿园战争       漫改2027春          天下第一日本最强武士选拔赛"
+      "content": "即将着陆　[春季档] (2027年4月±)        原创2027春          机动战士高达RGXARX-ZERO       原创2027春          数码宝贝青空之证       原创2027春          重兵装型女高中生       原创2027春          LONA       原创2027春          墨田企鹅恋爱白皮书"
     },
     {
       "property": "og:type",
@@ -62,7 +62,7 @@
     },
     {
       "property": "og:description",
-      "content": "即将着陆　[春季档] (2027年4月±)        原创2027春          机动战士高达RGXARX-ZERO       原创2027春          LONA       漫改2027春          神乐钵       漫改2027春          幼儿园战争       漫改2027春          天下第一日本最强武士选拔赛"
+      "content": "即将着陆　[春季档] (2027年4月±)        原创2027春          机动战士高达RGXARX-ZERO       原创2027春          数码宝贝青空之证       原创2027春          重兵装型女高中生       原创2027春          LONA       原创2027春          墨田企鹅恋爱白皮书"
     },
     {
       "property": "og:locale",
@@ -74,7 +74,19 @@
     },
     {
       "property": "og:image",
+      "content": "https://i0.hdslb.com/bfs/new_dyn/ee1a2ca7f06f446dac395a16e8526d6d512995925.jpg"
+    },
+    {
+      "property": "og:image",
+      "content": "https://i0.hdslb.com/bfs/new_dyn/3eedb0f688b27581978554e8ba5f75ab512995925.jpg"
+    },
+    {
+      "property": "og:image",
       "content": "https://i0.hdslb.com/bfs/new_dyn/f7a760b66d496a0dea6bc4da542b7d5a512995925.jpg"
+    },
+    {
+      "property": "og:image",
+      "content": "https://i0.hdslb.com/bfs/new_dyn/6ece9bbe6324f902fdfbae4e9901482e512995925.jpg"
     },
     {
       "property": "og:image",
@@ -83,6 +95,10 @@
     {
       "property": "og:image",
       "content": "https://i0.hdslb.com/bfs/new_dyn/d8635ef13bb279154b420af0b83361fe512995925.jpg"
+    },
+    {
+      "property": "og:image",
+      "content": "https://i0.hdslb.com/bfs/new_dyn/2105a28ad97567e738627ccc5fcd07cf512995925.jpg"
     },
     {
       "property": "og:image",
@@ -194,6 +210,10 @@
     },
     {
       "property": "og:image",
+      "content": "https://i0.hdslb.com/bfs/new_dyn/8c68fe9b88ad3db1f124c860b8c62e5a512995925.jpg"
+    },
+    {
+      "property": "og:image",
       "content": "https://i0.hdslb.com/bfs/new_dyn/e9df5e3aee1ea90a2cfac700bb99bf84512995925.jpg"
     },
     {
@@ -219,10 +239,6 @@
     {
       "property": "og:image",
       "content": "https://i0.hdslb.com/bfs/new_dyn/ba2948cb279622813d27c5c10fa3cda1512995925.jpg"
-    },
-    {
-      "property": "og:image",
-      "content": "https://i0.hdslb.com/bfs/new_dyn/5d7e3b6db779f3be6b5ee29ab7983f5d512995925.jpg"
     },
     {
       "property": "og:image",
@@ -298,6 +314,22 @@
     },
     {
       "property": "og:image",
+      "content": "https://i0.hdslb.com/bfs/new_dyn/703c4b8b69f9bb437040cf1f4360611b512995925.jpg"
+    },
+    {
+      "property": "og:image",
+      "content": "https://i0.hdslb.com/bfs/new_dyn/27cc4e2f8b7e0eef556fd47fed10726c512995925.jpg"
+    },
+    {
+      "property": "og:image",
+      "content": "https://i0.hdslb.com/bfs/new_dyn/0ad2f7eed2b6f394822e9c1263986056512995925.jpg"
+    },
+    {
+      "property": "og:image",
+      "content": "https://i0.hdslb.com/bfs/new_dyn/bcf9b4f1467828b48c819e774513ab23512995925.jpg"
+    },
+    {
+      "property": "og:image",
       "content": "https://i0.hdslb.com/bfs/new_dyn/35a5caad247c59445e02c39d4eabfba4512995925.jpg"
     },
     {
@@ -315,6 +347,10 @@
     {
       "property": "og:image",
       "content": "https://i0.hdslb.com/bfs/new_dyn/c08be94cb00e2f004925e915e6f3a10b512995925.jpg"
+    },
+    {
+      "property": "og:image",
+      "content": "https://i0.hdslb.com/bfs/new_dyn/a1cd6d91d86d5a085f336beed7091cd4512995925.jpg"
     },
     {
       "property": "og:image",
@@ -462,7 +498,7 @@
     },
     {
       "property": "article:modified_time",
-      "content": "2026-12-09T14:08:24.298Z"
+      "content": "2026-12-15T13:46:08.758Z"
     },
     {
       "property": "article:author",
@@ -495,8 +531,8 @@
     {}
   ],
   "content": {
-    "text": "即将着陆 [春季档] (2027年4月±)\n原创\n2027春\n机动战士高达RG\nXARX-ZERO\n原创\n2027春\nLONA\n漫改\n2027春\n神乐钵\n漫改\n2027春\n幼儿园战争\n漫改\n2027春\n天下第一日本\n最强武士选拔赛\n漫改\n2027春\n少女之血\n漫改\n2027春\n命运回溯士\n漫改\n2027春\n觉醒吧 铲屎官\n漫改\n2027春\n迷迷糊糊狐狸Q\n漫改\n2027春\n加奈子的幸福杀手生活\n漫改\n2027春\n眼镜仔、\n偶尔、是不良\n漫改\n2027春\n楠木同学\n高中出道失败了\n漫改\n2027春\n我喜欢的她\n喜欢的人\n漫改\n2027春\n泪雨和小夜曲\n漫改\n2027春\n放学后归宅日常\n漫改\n2027春\n放学后的偶像\n有一个秘密\n漫改\n2027春\n南家三姐妹\n第5期\n漫改\n2027春\n摇曳露营△\n第4期\n漫改\n2027春\n我心里危险的东西\n第3期\n漫改\n2027春\n跃动青春\n第2期\n漫改\n2027春\n失忆投捕\n第2期\n漫改\n2027春\n转生变成史莱姆\n克莱曼Revenge\n小说改\n2027春\n药屋少女的呢喃\n第3期 Part.2\n小说改\n2027春\n罗梅莉亚战记\nPart.2\n小说改\n2027春\n暴食狂战士\n第2期\n小说改\n2027春\n魔女与佣兵\n小说改\n2027春\n古书堂事件手帖\n游戏改\n2027春\nFree Fire\nDaybreak\n游戏改\n2027春\n千恋＊万花\n预计着陆 [夏季档] (2027年7月±)\n漫改\n2027夏\n鵺之阴阳师\n漫改\n2027夏\n候鸟与蜗牛\n漫改\n2027夏\n家里毛茸茸的\n柴犬灵\n漫改\n2027夏\n先进医疗\n和魔法没两样\n漫改\n2027夏\nJOJO的奇妙冒险\n飙马野郎4thｰ6th\n小说改\n2027夏\n转生变成史莱姆\n第4期 Part.2\n小说改\n2027夏\n身为女性向游戏的女主角挑战最强生存剧\n预计着陆 [秋季档] (2027年10月±)\n漫改\n2027秋\n新\n超能力魔美\n漫改\n2027秋\n迷宫饭\n第2期\n已预计2027年内\n原创\n2027\n数码宝贝\n新系列\n原创\n2027\n双重暗影\n光之美少女的女反派们\n原创\n2027\nRE:BEL\nROBOTICA\n漫改\n2027\n魔法少女伊莉雅\nFINALE\n漫改\n2027\n间谍过家家\n第4期\n漫改\n2027\n胆大党\n第3期\n漫改\n2027\n憧憬成为魔法少女\n第2期\n漫改\n2027\n魔女与使魔\n第2期\n漫改\n2027\n迦楠大人的白给\n是恶魔级 第2期\n漫改\n2027\n花样少年少女\n第3期\n漫改\n2027\n雷霆三人行\n第2期\n漫改\n2027\n废渊战鬼\n第2期\n漫改\n2027\n黑暗集会\n第2期\n漫改\n2027\n新 北斗神拳\nPart.2\n漫改\n2027\n新\n乌龙派出所\n漫改\n2027\n骨龙的宝贝女儿\n漫改\n2027\n索亚菈与魔物之家\n漫改\n2027\n吸血十字界\n漫改\n2027\n爱寐七公主\n漫改\n2027\n魔王军团性怀不轨\n漫改\n2027\n战奏教室\n漫改\n2027\n望爱前辈是朋友\n漫改\n2027\n赌徒银行\n漫改\n2027\n胡桃同学\n是人造人\n漫改\n2027\n25时 赤坂见\n漫改\n2027\n致性别为\n蒙娜丽莎的你\n漫改\n2027\n无法发声的少女\n觉得她太过温柔\n漫改\n2027\n思密录音室\n漫改\n2027\n当铺千金的珠宝盒\n漫改\n2027\n事实有时是谎言\n漫改\n2027\n实衣与山田小姐\n漫改\n2027\n恋爱吧\n冒牌天使\n漫改\n2027\n再婚皇后\n漫改\n2027\n少年佣兵\n漫改\n2027\n斗神转生记\n漫改\n2027\n偕云前往北北西\n漫改\n2027\n摇滚动画魂\n漫改\n2027\n雨夜之月\n漫改\n2027\n幻影敢死队\n小说改\n2027\n国王的求婚\n小说改\n2027\nBLADE & BASTARD\n小说改\n2027\n恶役千金的真面目\n小说改\n2027\n惨遭定罪99次的\n轮回千金 今生竟是\n备受宠爱模式\n小说改\n2027\n反派千金流放后\n利用教会改革美食\n过上悠然的修女生活\n小说改\n2027\n不知我的死亡Flag将于何处停止\n小说改\n2027\n那个人 后来…\n小说改\n2027\n自不幸开始的最强\n小说改\n2027\nDestiny Unchain Online\n小说改\n2027\n最弱的我\n用穿墙bug变强\n小说改\n2027\n关于我吃了怪物肉登上王位这档事\n小说改\n2027\n没有得到回报的村民A\n被贵族捡来溺爱\n而觉醒神技能\n小说改\n2027\n不时轻声地以俄语遮羞的邻座艾莉同学 第2期\n小说改\n2027\nGATE2\n奇幻海上自卫队\n小说改\n2027\n欢迎来到实力至上主义教室 第5期\n小说改\n2027\n为美好的世界\n献上祝福 第4期\n小说改\n2027\n盾之勇者成名录\n第5期\n小说改\n2027\n无职转生\n第3期 Part.2\n游戏衍\n2027\n死亡搁浅\n隔离\n备战2028\n漫改\n2027\n不死不幸\n第2期",
-    "html": "<div class=\"post-body\" itemprop=\"articleBody\">\n<!DOCTYPE html>\n\n<html>\n<head>\n<meta/>\n</head>\n<body>\n<br/>\n<!--2027春-->\n<p class=\"future_intro\"><b>即将着陆　[春季档] (2027年4月±)</b></p>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_a\">原创</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/5db2e8891dd19f5379a381f1a5c29122512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">机动战士高达RG<br/>XARX-ZERO</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_a\">原创</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/f7a760b66d496a0dea6bc4da542b7d5a512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">LONA</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/4a89572d85303aaf82eea79b07db89f2512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">神乐钵</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/d8635ef13bb279154b420af0b83361fe512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">幼儿园战争</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/b271039ee7b25f9e21ee80f72ab973c1512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">天下第一日本<br/>最强武士选拔赛</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/4e13ff335fbd2815a2214ff4c66567ab512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">少女之血</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/f8a4d70bbb779c094803de06b80cf0e7512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">命运回溯士</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/c33f33c8f294032cfe43e560d35f7c9d512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">觉醒吧 铲屎官</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/90b035a0c8f142dc3b72ba9197eeb04e512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">迷迷糊糊狐狸Q</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/14203eaed051dd31b84aa7a06641c40f512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">加奈子的幸福杀手生活</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/b77ed8cf5e16eee454413214efdad3c7512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">眼镜仔、<br/>偶尔、是不良</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/266e9786ab7d41a415aaa08c838094bd512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">楠木同学<br/>高中出道失败了</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/b8f47c6d534b931f33703811ef9e103d512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">我喜欢的她<br/>喜欢的人</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/a4ef0f9640c2f7255cdf436915a297a9512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">泪雨和小夜曲</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/6f798e6ddcf7d1e242b87d92c449812f512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">放学后归宅日常</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/3a1b9d298a545fd75444e722f3ef43ce512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">放学后的偶像<br/>有一个秘密</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/c84f922aca51df29e30809d0e433b3b4512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">南家三姐妹<br/>第5期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/fc76f2103fb497610b16a28008cad1df512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">摇曳露营△<br/>第4期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/1b6f076c0e96f4387571e935cad9b56a512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">我心里危险的东西<br/>第3期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/9418d87a2c09920635b8edadae4f2d69512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">跃动青春<br/>第2期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/3697b606aacd0286fec85b8872cdc88c512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">失忆投捕<br/>第2期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/98ab5f544e12b235f9ef8371f7d363da512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">转生变成史莱姆<br/>克莱曼Revenge</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/56ee58af8b2e5e287709b21a39d71768512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">药屋少女的呢喃<br/>第3期 Part.2</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/3d662c05b18ef1f1fdf33fdcc55f5bc3512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">罗梅莉亚战记<br/>Part.2</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/c0735bc57cc5d595a545f0c3759d747e512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">暴食狂战士<br/>第2期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/5c55710dfa97ed55992c26e468daccae512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">魔女与佣兵</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/812239cae947b4968f1dc47d638d2709512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">古书堂事件手帖</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_d\">游戏改</p><p class=\"future_date_\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/43352cd24c52147abdff3515f2ddf142512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">Free Fire<br/>Daybreak</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_d\">游戏改</p><p class=\"future_date_\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/0d4444211bdbfcae51df36f4e64ad51f512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">千恋＊万花</td></tr></table></div></div>\n<div style=\"clear:both\"></div>\n<p><br/><hr/></p>\n<!--2027夏-->\n<p class=\"future_intro\"><b>预计着陆　[夏季档] (2027年7月±)</b></p>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027夏</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/598377ba2f735ee09211d1d20337a14b512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">鵺之阴阳师</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027夏</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/5604ecaa6778ef1b3f148094fabc8bdb512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">候鸟与蜗牛</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027夏</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/e9df5e3aee1ea90a2cfac700bb99bf84512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">家里毛茸茸的<br/>柴犬灵</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027夏</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/7fd6cc2a97c64b92a5ea30b7823c2a17512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">先进医疗<br/>和魔法没两样</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027夏</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/2208e1e48e5b967c05767b3b3faaee7d512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">JOJO的奇妙冒险<br/>飙马野郎4thｰ6th</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027夏</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/27e20ba4e10c6b0b1e2cb1b9e084f4cd512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">转生变成史莱姆<br/>第4期 Part.2</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027夏</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/f9db05edfbe7945bf5c29ed06558ffeb512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title__\">身为女性向游戏的女主角挑战最强生存剧</td></tr></table></div></div>\n<div style=\"clear:both\"></div>\n<p><br/><hr/></p>\n<!--2027春-->\n<p class=\"future_intro\"><b>预计着陆　[秋季档] (2027年10月±)</b></p>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027秋</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/beac7f97e607a47a49a7ae3162b5f51b512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">新<br/>超能力魔美</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027秋</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/ba2948cb279622813d27c5c10fa3cda1512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">迷宫饭<br/>第2期</td></tr></table></div></div>\n<div style=\"clear:both\"></div>\n<p><br/><hr/></p>\n<!--2027预定-->\n<p class=\"future_intro\"><b>已预计2027年内</b></p>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_a\">原创</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/5d7e3b6db779f3be6b5ee29ab7983f5d512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">数码宝贝<br/>新系列</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_a\">原创</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/125ea278a743e61a43c3f2c6ca7a6a8e512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title__\">双重暗影<br/>光之美少女的女反派们</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_a\">原创</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/a63dc505696cfd40a0eaaea0da976bbe512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">RE:BEL<br/>ROBOTICA</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/203a7b50d0fe16a4a19e79535f40cccb512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">魔法少女伊莉雅<br/>FINALE</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/f9464f9198b49cc840118ac6589423cf512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">间谍过家家<br/>第4期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/7025e2eceab754b3d09bc50a6c403021512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">胆大党<br/>第3期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/d5bd4d09e1579f58df6f04958607757d512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">憧憬成为魔法少女<br/>第2期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/15eb0ec8ee79e8a665a83027a27b1607512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">魔女与使魔<br/>第2期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/971f1361eaf7e9086e923f9bbe63a22a512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">迦楠大人的白给<br/>是恶魔级 第2期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/f6fd144e178bc398971b6a24294ef061512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">花样少年少女<br/>第3期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/a6d48c024d22dc6ce261ed92b0f39a67512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">雷霆三人行<br/>第2期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/611147555c740930fa8b2cc3a0cac8ea512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">废渊战鬼<br/>第2期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/c0e84fa6dffe82f80dcc154e6eca3367512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">黑暗集会<br/>第2期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/b47772dd69258095073454b81d7cbe27512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">新 北斗神拳<br/>Part.2</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/9f06191bb3b48587a5c0c8ad6c2d3850512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">新<br/>乌龙派出所</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/fc6d92b3b52646a7d73595a3ba1fd9fb512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">骨龙的宝贝女儿</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/5718737c85c63104289c4aa90a217f45512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">索亚菈与魔物之家</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/9f231fc3a5731848063e6b02c2416780512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">吸血十字界</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/ab26988935cad464762b297e3348f8c5512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">爱寐七公主</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/35a5caad247c59445e02c39d4eabfba4512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">魔王军团性怀不轨</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/98d35784d69525f7367846d4be18b263512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">战奏教室</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/2883239697d411512383103400f04270512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">望爱前辈是朋友</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/07a11dc998aa965838ce8c2cee84d967512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">赌徒银行</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/c08be94cb00e2f004925e915e6f3a10b512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">胡桃同学<br/>是人造人</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/7935e92b089ffcf4c650cfb5c9e17a2b512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">25时 赤坂见</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/632ef3b6df7c6cf73d08b6f12f316a0f512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">致性别为<br/>蒙娜丽莎的你</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/79b62ca2bd2d6115d0f0aa79eee02242512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">无法发声的少女<br/>觉得她太过温柔</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/97b63832e96b0eaa06dcc2f753cd2233512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">思密录音室</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/8603621a71bbc0ad1ff284c5eb1eb46e512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">当铺千金的珠宝盒</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/febc122c47d1bace80c0c0c770861edb512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">事实有时是谎言</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/7fa9a000962a9f250ea1e2798b0868ec512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">实衣与山田小姐</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/306f88225704c82869b599ca7329c840512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">恋爱吧<br/>冒牌天使</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/1184564ffbb7b8bb88243df7457d6f73512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">再婚皇后</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/aea1d590ae9a432d716ddf45eb98ab09512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">少年佣兵</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/710d55f505cbc45e128f54a32f85ac3e512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">斗神转生记</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/26b3a23be0455eb5a98292f17c3a8e14512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">偕云前往北北西</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/f7e5fade58917f2e6885c178d1ed5d96512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">摇滚动画魂</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/84ad1aca3607449976a2611c01cbbcda512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">雨夜之月</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/e1d78a9180f341ba87e5f9a3593a0815512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">幻影敢死队</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/4eb41d572372d0ea21032e5648e2d67a512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">国王的求婚</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/b00348d884bcd919e643aa392f2b975a512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">BLADE &amp; BASTARD</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/dd47d9f55cf40dd511681576d306cc67512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">恶役千金的真面目</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/9136c6bb7da16c9a6dd165c87c15869e512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title__\">惨遭定罪99次的<br/>轮回千金 今生竟是<br/>备受宠爱模式</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/6d3126641efd10e1d1dfc817fa214531512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title__\">反派千金流放后<br/>利用教会改革美食<br/>过上悠然的修女生活</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/a93717d245fee70450e46b0b0ee5e7a6512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">不知我的死亡Flag将于何处停止</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/07f32ce58e2da532469e410f7ae10d81512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">那个人 后来…</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/abe5630a79a5caacb66fcdc7ac402d2f512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">自不幸开始的最强</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/910c379103782db9b83459ff63adfb9c512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">Destiny Unchain Online</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/2c9767649eb0353b128ba2ab07090c46512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">最弱的我<br/>用穿墙bug变强</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/f4c016b941be3578a4f19b0a418de709512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">关于我吃了怪物肉登上王位这档事</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/cedb0111ffc869084f41f19d055bc85a512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title__\">没有得到回报的村民A<br/>被贵族捡来溺爱<br/>而觉醒神技能</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/494dbd15e22b7d30a884b29878c197d2512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title__\">不时轻声地以俄语遮羞的邻座艾莉同学 第2期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/f85d535448f57de0c997c69b06e4396c512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title__\">GATE2<br/>奇幻海上自卫队</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/09c72971091c32bc914bbbe778fd02ff512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title__\">欢迎来到实力至上主义教室 第5期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/1c0cf3a590ed9f8e63b0dde68644842c512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">为美好的世界<br/>献上祝福 第4期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/3cf56a11b0463a25727af2779bec343c512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">盾之勇者成名录<br/>第5期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/fc9756485627c56defe20ece6e1b4e21512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">无职转生<br/>第3期 Part.2</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_d\">游戏衍</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/c76118aeae3182f6161665a25bd166c0512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">死亡搁浅<br/>隔离</td></tr></table></div></div>\n<div style=\"clear:both\"></div>\n<p><br/><hr/></p>\n<!--2028预定-->\n<p class=\"future_intro\"><b>备战2028</b></p>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/bd49f99bfa55cd1c20f83b895df36429512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">不死不幸<br/>第2期</td></tr></table></div></div>\n<div style=\"clear:both\"></div>\n<p><br/><br/><br/></p>\n</body>\n</html>\n</div>",
+    "text": "即将着陆 [春季档] (2027年4月±)\n原创\n2027春\n机动战士高达RG\nXARX-ZERO\n原创\n2027春\n数码宝贝\n青空之证\n原创\n2027春\n重兵装型\n女高中生\n原创\n2027春\nLONA\n原创\n2027春\n墨田企鹅\n恋爱白皮书\n漫改\n2027春\n神乐钵\n漫改\n2027春\n幼儿园战争\n漫改\n2027春\n税金买的书\n漫改\n2027春\n天下第一日本\n最强武士选拔赛\n漫改\n2027春\n少女之血\n漫改\n2027春\n命运回溯士\n漫改\n2027春\n觉醒吧 铲屎官\n漫改\n2027春\n迷迷糊糊狐狸Q\n漫改\n2027春\n加奈子的幸福杀手生活\n漫改\n2027春\n眼镜仔、\n偶尔、是不良\n漫改\n2027春\n楠木同学\n高中出道失败了\n漫改\n2027春\n我喜欢的她\n喜欢的人\n漫改\n2027春\n泪雨和小夜曲\n漫改\n2027春\n放学后归宅日常\n漫改\n2027春\n放学后的偶像\n有一个秘密\n漫改\n2027春\n南家三姐妹\n第5期\n漫改\n2027春\n摇曳露营△\n第4期\n漫改\n2027春\n我心里危险的东西\n第3期\n漫改\n2027春\n跃动青春\n第2期\n漫改\n2027春\n失忆投捕\n第2期\n漫改\n2027春\n转生变成史莱姆\n克莱曼Revenge\n小说改\n2027春\n药屋少女的呢喃\n第3期 Part.2\n小说改\n2027春\n罗梅莉亚战记\nPart.2\n小说改\n2027春\n暴食狂战士\n第2期\n小说改\n2027春\n魔女与佣兵\n小说改\n2027春\n古书堂事件手帖\n游戏改\n2027春\nFree Fire\nDaybreak\n游戏改\n2027春\n千恋＊万花\n预计着陆 [夏季档] (2027年7月±)\n漫改\n2027夏\n鵺之阴阳师\n漫改\n2027夏\n候鸟与蜗牛\n漫改\n2027夏\n普普通通轻音部\n漫改\n2027夏\n家里毛茸茸的\n柴犬灵\n漫改\n2027夏\n先进医疗\n和魔法没两样\n漫改\n2027夏\nJOJO的奇妙冒险\n飙马野郎4thｰ6th\n小说改\n2027夏\n转生变成史莱姆\n第4期 Part.2\n小说改\n2027夏\n身为女性向游戏的女主角挑战最强生存剧\n预计着陆 [秋季档] (2027年10月±)\n漫改\n2027秋\n新\n超能力魔美\n漫改\n2027秋\n迷宫饭\n第2期\n即将定档（已预订2027年年内）\n原创\n2027\n双重暗影\n光之美少女的女反派们\n原创\n2027\nRE:BEL\nROBOTICA\n漫改\n2027\n魔法少女伊莉雅\nFINALE\n漫改\n2027\n间谍过家家\n第4期\n漫改\n2027\n胆大党\n第3期\n漫改\n2027\n憧憬成为魔法少女\n第2期\n漫改\n2027\n魔女与使魔\n第2期\n漫改\n2027\n迦楠大人的白给\n是恶魔级 第2期\n漫改\n2027\n花样少年少女\n第3期\n漫改\n2027\n雷霆三人行\n第2期\n漫改\n2027\n废渊战鬼\n第2期\n漫改\n2027\n黑暗集会\n第2期\n漫改\n2027\n新 北斗神拳\nPart.2\n漫改\n2027\n新\n乌龙派出所\n漫改\n2027\n骨龙的宝贝女儿\n漫改\n2027\n索亚菈与魔物之家\n漫改\n2027\n吸血十字界\n漫改\n2027\n爱寐七公主\n漫改\n2027\n尾守月美希和奇日常\n漫改\n2027\n转生魔女宣告灭亡\n漫改\n2027\n黑夜游行\n漫改\n2027\n冒牌炼金术师\n漫改\n2027\n魔王军团性怀不轨\n漫改\n2027\n战奏教室\n漫改\n2027\n望爱前辈是朋友\n漫改\n2027\n赌徒银行\n漫改\n2027\n胡桃同学\n是人造人\n漫改\n2027\n春之风暴与怪兽\n漫改\n2027\n25时 赤坂见\n漫改\n2027\n致性别为\n蒙娜丽莎的你\n漫改\n2027\n无法发声的少女\n觉得她太过温柔\n漫改\n2027\n思密录音室\n漫改\n2027\n当铺千金的珠宝盒\n漫改\n2027\n事实有时是谎言\n漫改\n2027\n实衣与山田小姐\n漫改\n2027\n恋爱吧\n冒牌天使\n漫改\n2027\n再婚皇后\n漫改\n2027\n少年佣兵\n漫改\n2027\n斗神转生记\n漫改\n2027\n偕云前往北北西\n漫改\n2027\n摇滚动画魂\n漫改\n2027\n雨夜之月\n漫改\n2027\n幻影敢死队\n小说改\n2027\n国王的求婚\n小说改\n2027\nBLADE & BASTARD\n小说改\n2027\n恶役千金的真面目\n小说改\n2027\n惨遭定罪99次的\n轮回千金 今生竟是\n备受宠爱模式\n小说改\n2027\n反派千金流放后\n利用教会改革美食\n过上悠然的修女生活\n小说改\n2027\n不知我的死亡Flag将于何处停止\n小说改\n2027\n那个人 后来…\n小说改\n2027\n自不幸开始的最强\n小说改\n2027\nDestiny Unchain Online\n小说改\n2027\n最弱的我\n用穿墙bug变强\n小说改\n2027\n关于我吃了怪物肉登上王位这档事\n小说改\n2027\n没有得到回报的村民A\n被贵族捡来溺爱\n而觉醒神技能\n小说改\n2027\n不时轻声地以俄语遮羞的邻座艾莉同学 第2期\n小说改\n2027\nGATE2\n奇幻海上自卫队\n小说改\n2027\n欢迎来到实力至上主义教室 第5期\n小说改\n2027\n为美好的世界\n献上祝福 第4期\n小说改\n2027\n盾之勇者成名录\n第5期\n小说改\n2027\n无职转生\n第3期 Part.2\n游戏衍\n2027\n死亡搁浅\n隔离\n备战2028\n漫改\n2027\n不死不幸\n第2期",
+    "html": "<div class=\"post-body\" itemprop=\"articleBody\">\n<!DOCTYPE html>\n\n<html>\n<head>\n<meta/>\n</head>\n<body>\n<br/>\n<!--2027春-->\n<p class=\"future_intro\"><b>即将着陆　[春季档] (2027年4月±)</b></p>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_a\">原创</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/5db2e8891dd19f5379a381f1a5c29122512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">机动战士高达RG<br/>XARX-ZERO</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_a\">原创</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/ee1a2ca7f06f446dac395a16e8526d6d512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">数码宝贝<br/>青空之证</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_a\">原创</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/3eedb0f688b27581978554e8ba5f75ab512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">重兵装型<br/>女高中生</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_a\">原创</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/f7a760b66d496a0dea6bc4da542b7d5a512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">LONA</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_a\">原创</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/6ece9bbe6324f902fdfbae4e9901482e512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">墨田企鹅<br/>恋爱白皮书</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/4a89572d85303aaf82eea79b07db89f2512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">神乐钵</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/d8635ef13bb279154b420af0b83361fe512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">幼儿园战争</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/2105a28ad97567e738627ccc5fcd07cf512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">税金买的书</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/b271039ee7b25f9e21ee80f72ab973c1512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">天下第一日本<br/>最强武士选拔赛</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/4e13ff335fbd2815a2214ff4c66567ab512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">少女之血</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/f8a4d70bbb779c094803de06b80cf0e7512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">命运回溯士</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/c33f33c8f294032cfe43e560d35f7c9d512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">觉醒吧 铲屎官</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/90b035a0c8f142dc3b72ba9197eeb04e512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">迷迷糊糊狐狸Q</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/14203eaed051dd31b84aa7a06641c40f512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">加奈子的幸福杀手生活</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/b77ed8cf5e16eee454413214efdad3c7512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">眼镜仔、<br/>偶尔、是不良</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/266e9786ab7d41a415aaa08c838094bd512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">楠木同学<br/>高中出道失败了</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/b8f47c6d534b931f33703811ef9e103d512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">我喜欢的她<br/>喜欢的人</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/a4ef0f9640c2f7255cdf436915a297a9512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">泪雨和小夜曲</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/6f798e6ddcf7d1e242b87d92c449812f512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">放学后归宅日常</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/3a1b9d298a545fd75444e722f3ef43ce512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">放学后的偶像<br/>有一个秘密</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/c84f922aca51df29e30809d0e433b3b4512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">南家三姐妹<br/>第5期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/fc76f2103fb497610b16a28008cad1df512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">摇曳露营△<br/>第4期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/1b6f076c0e96f4387571e935cad9b56a512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">我心里危险的东西<br/>第3期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/9418d87a2c09920635b8edadae4f2d69512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">跃动青春<br/>第2期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/3697b606aacd0286fec85b8872cdc88c512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">失忆投捕<br/>第2期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/98ab5f544e12b235f9ef8371f7d363da512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">转生变成史莱姆<br/>克莱曼Revenge</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/56ee58af8b2e5e287709b21a39d71768512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">药屋少女的呢喃<br/>第3期 Part.2</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/3d662c05b18ef1f1fdf33fdcc55f5bc3512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">罗梅莉亚战记<br/>Part.2</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/c0735bc57cc5d595a545f0c3759d747e512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">暴食狂战士<br/>第2期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/5c55710dfa97ed55992c26e468daccae512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">魔女与佣兵</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/812239cae947b4968f1dc47d638d2709512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">古书堂事件手帖</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_d\">游戏改</p><p class=\"future_date_\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/43352cd24c52147abdff3515f2ddf142512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">Free Fire<br/>Daybreak</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_d\">游戏改</p><p class=\"future_date_\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/0d4444211bdbfcae51df36f4e64ad51f512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">千恋＊万花</td></tr></table></div></div>\n<div style=\"clear:both\"></div>\n<p><br/><hr/></p>\n<!--2027夏-->\n<p class=\"future_intro\"><b>预计着陆　[夏季档] (2027年7月±)</b></p>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027夏</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/598377ba2f735ee09211d1d20337a14b512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">鵺之阴阳师</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027夏</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/5604ecaa6778ef1b3f148094fabc8bdb512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">候鸟与蜗牛</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027夏</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/8c68fe9b88ad3db1f124c860b8c62e5a512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">普普通通轻音部</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027夏</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/e9df5e3aee1ea90a2cfac700bb99bf84512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">家里毛茸茸的<br/>柴犬灵</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027夏</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/7fd6cc2a97c64b92a5ea30b7823c2a17512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">先进医疗<br/>和魔法没两样</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027夏</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/2208e1e48e5b967c05767b3b3faaee7d512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">JOJO的奇妙冒险<br/>飙马野郎4thｰ6th</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027夏</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/27e20ba4e10c6b0b1e2cb1b9e084f4cd512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">转生变成史莱姆<br/>第4期 Part.2</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027夏</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/f9db05edfbe7945bf5c29ed06558ffeb512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title__\">身为女性向游戏的女主角挑战最强生存剧</td></tr></table></div></div>\n<div style=\"clear:both\"></div>\n<p><br/><hr/></p>\n<!--2027春-->\n<p class=\"future_intro\"><b>预计着陆　[秋季档] (2027年10月±)</b></p>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027秋</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/beac7f97e607a47a49a7ae3162b5f51b512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">新<br/>超能力魔美</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027秋</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/ba2948cb279622813d27c5c10fa3cda1512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">迷宫饭<br/>第2期</td></tr></table></div></div>\n<div style=\"clear:both\"></div>\n<p><br/><hr/></p>\n<!--2027预定-->\n<p class=\"future_intro\"><b>即将定档（已预订2027年年内）</b></p>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_a\">原创</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/125ea278a743e61a43c3f2c6ca7a6a8e512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title__\">双重暗影<br/>光之美少女的女反派们</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_a\">原创</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/a63dc505696cfd40a0eaaea0da976bbe512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">RE:BEL<br/>ROBOTICA</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/203a7b50d0fe16a4a19e79535f40cccb512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">魔法少女伊莉雅<br/>FINALE</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/f9464f9198b49cc840118ac6589423cf512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">间谍过家家<br/>第4期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/7025e2eceab754b3d09bc50a6c403021512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">胆大党<br/>第3期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/d5bd4d09e1579f58df6f04958607757d512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">憧憬成为魔法少女<br/>第2期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/15eb0ec8ee79e8a665a83027a27b1607512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">魔女与使魔<br/>第2期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/971f1361eaf7e9086e923f9bbe63a22a512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">迦楠大人的白给<br/>是恶魔级 第2期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/f6fd144e178bc398971b6a24294ef061512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">花样少年少女<br/>第3期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/a6d48c024d22dc6ce261ed92b0f39a67512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">雷霆三人行<br/>第2期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/611147555c740930fa8b2cc3a0cac8ea512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">废渊战鬼<br/>第2期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/c0e84fa6dffe82f80dcc154e6eca3367512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">黑暗集会<br/>第2期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/b47772dd69258095073454b81d7cbe27512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">新 北斗神拳<br/>Part.2</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/9f06191bb3b48587a5c0c8ad6c2d3850512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">新<br/>乌龙派出所</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/fc6d92b3b52646a7d73595a3ba1fd9fb512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">骨龙的宝贝女儿</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/5718737c85c63104289c4aa90a217f45512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">索亚菈与魔物之家</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/9f231fc3a5731848063e6b02c2416780512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">吸血十字界</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/ab26988935cad464762b297e3348f8c5512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">爱寐七公主</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/703c4b8b69f9bb437040cf1f4360611b512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">尾守月美希和奇日常</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/27cc4e2f8b7e0eef556fd47fed10726c512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">转生魔女宣告灭亡</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/0ad2f7eed2b6f394822e9c1263986056512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">黑夜游行</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/bcf9b4f1467828b48c819e774513ab23512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">冒牌炼金术师</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/35a5caad247c59445e02c39d4eabfba4512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">魔王军团性怀不轨</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/98d35784d69525f7367846d4be18b263512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">战奏教室</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/2883239697d411512383103400f04270512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">望爱前辈是朋友</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/07a11dc998aa965838ce8c2cee84d967512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">赌徒银行</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/c08be94cb00e2f004925e915e6f3a10b512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">胡桃同学<br/>是人造人</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/a1cd6d91d86d5a085f336beed7091cd4512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">春之风暴与怪兽</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/7935e92b089ffcf4c650cfb5c9e17a2b512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">25时 赤坂见</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/632ef3b6df7c6cf73d08b6f12f316a0f512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">致性别为<br/>蒙娜丽莎的你</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/79b62ca2bd2d6115d0f0aa79eee02242512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">无法发声的少女<br/>觉得她太过温柔</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/97b63832e96b0eaa06dcc2f753cd2233512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">思密录音室</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/8603621a71bbc0ad1ff284c5eb1eb46e512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">当铺千金的珠宝盒</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/febc122c47d1bace80c0c0c770861edb512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">事实有时是谎言</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/7fa9a000962a9f250ea1e2798b0868ec512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">实衣与山田小姐</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/306f88225704c82869b599ca7329c840512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">恋爱吧<br/>冒牌天使</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/1184564ffbb7b8bb88243df7457d6f73512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">再婚皇后</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/aea1d590ae9a432d716ddf45eb98ab09512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">少年佣兵</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/710d55f505cbc45e128f54a32f85ac3e512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">斗神转生记</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/26b3a23be0455eb5a98292f17c3a8e14512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">偕云前往北北西</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/f7e5fade58917f2e6885c178d1ed5d96512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">摇滚动画魂</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/84ad1aca3607449976a2611c01cbbcda512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">雨夜之月</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/e1d78a9180f341ba87e5f9a3593a0815512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">幻影敢死队</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/4eb41d572372d0ea21032e5648e2d67a512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">国王的求婚</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/b00348d884bcd919e643aa392f2b975a512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">BLADE &amp; BASTARD</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/dd47d9f55cf40dd511681576d306cc67512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">恶役千金的真面目</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/9136c6bb7da16c9a6dd165c87c15869e512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title__\">惨遭定罪99次的<br/>轮回千金 今生竟是<br/>备受宠爱模式</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/6d3126641efd10e1d1dfc817fa214531512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title__\">反派千金流放后<br/>利用教会改革美食<br/>过上悠然的修女生活</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/a93717d245fee70450e46b0b0ee5e7a6512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">不知我的死亡Flag将于何处停止</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/07f32ce58e2da532469e410f7ae10d81512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">那个人 后来…</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/abe5630a79a5caacb66fcdc7ac402d2f512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">自不幸开始的最强</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/910c379103782db9b83459ff63adfb9c512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">Destiny Unchain Online</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/2c9767649eb0353b128ba2ab07090c46512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">最弱的我<br/>用穿墙bug变强</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/f4c016b941be3578a4f19b0a418de709512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">关于我吃了怪物肉登上王位这档事</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/cedb0111ffc869084f41f19d055bc85a512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title__\">没有得到回报的村民A<br/>被贵族捡来溺爱<br/>而觉醒神技能</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/494dbd15e22b7d30a884b29878c197d2512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title__\">不时轻声地以俄语遮羞的邻座艾莉同学 第2期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/f85d535448f57de0c997c69b06e4396c512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title__\">GATE2<br/>奇幻海上自卫队</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/09c72971091c32bc914bbbe778fd02ff512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title__\">欢迎来到实力至上主义教室 第5期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/1c0cf3a590ed9f8e63b0dde68644842c512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">为美好的世界<br/>献上祝福 第4期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/3cf56a11b0463a25727af2779bec343c512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">盾之勇者成名录<br/>第5期</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_c\">小说改</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/fc9756485627c56defe20ece6e1b4e21512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">无职转生<br/>第3期 Part.2</td></tr></table></div></div>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_d\">游戏衍</p><p class=\"future_date_\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/c76118aeae3182f6161665a25bd166c0512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">死亡搁浅<br/>隔离</td></tr></table></div></div>\n<div style=\"clear:both\"></div>\n<p><br/><hr/></p>\n<!--2028预定-->\n<p class=\"future_intro\"><b>备战2028</b></p>\n<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/bd49f99bfa55cd1c20f83b895df36429512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">不死不幸<br/>第2期</td></tr></table></div></div>\n<div style=\"clear:both\"></div>\n<p><br/><br/><br/></p>\n</body>\n</html>\n</div>",
     "links": [],
     "images": [
       {
@@ -508,9 +544,33 @@
         "title": null
       },
       {
+        "url": "https://i0.hdslb.com/bfs/new_dyn/ee1a2ca7f06f446dac395a16e8526d6d512995925.jpg",
+        "src": null,
+        "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/ee1a2ca7f06f446dac395a16e8526d6d512995925.jpg",
+        "srcset": null,
+        "alt": null,
+        "title": null
+      },
+      {
+        "url": "https://i0.hdslb.com/bfs/new_dyn/3eedb0f688b27581978554e8ba5f75ab512995925.jpg",
+        "src": null,
+        "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/3eedb0f688b27581978554e8ba5f75ab512995925.jpg",
+        "srcset": null,
+        "alt": null,
+        "title": null
+      },
+      {
         "url": "https://i0.hdslb.com/bfs/new_dyn/f7a760b66d496a0dea6bc4da542b7d5a512995925.jpg",
         "src": null,
         "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/f7a760b66d496a0dea6bc4da542b7d5a512995925.jpg",
+        "srcset": null,
+        "alt": null,
+        "title": null
+      },
+      {
+        "url": "https://i0.hdslb.com/bfs/new_dyn/6ece9bbe6324f902fdfbae4e9901482e512995925.jpg",
+        "src": null,
+        "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/6ece9bbe6324f902fdfbae4e9901482e512995925.jpg",
         "srcset": null,
         "alt": null,
         "title": null
@@ -527,6 +587,14 @@
         "url": "https://i0.hdslb.com/bfs/new_dyn/d8635ef13bb279154b420af0b83361fe512995925.jpg",
         "src": null,
         "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/d8635ef13bb279154b420af0b83361fe512995925.jpg",
+        "srcset": null,
+        "alt": null,
+        "title": null
+      },
+      {
+        "url": "https://i0.hdslb.com/bfs/new_dyn/2105a28ad97567e738627ccc5fcd07cf512995925.jpg",
+        "src": null,
+        "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/2105a28ad97567e738627ccc5fcd07cf512995925.jpg",
         "srcset": null,
         "alt": null,
         "title": null
@@ -748,6 +816,14 @@
         "title": null
       },
       {
+        "url": "https://i0.hdslb.com/bfs/new_dyn/8c68fe9b88ad3db1f124c860b8c62e5a512995925.jpg",
+        "src": null,
+        "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/8c68fe9b88ad3db1f124c860b8c62e5a512995925.jpg",
+        "srcset": null,
+        "alt": null,
+        "title": null
+      },
+      {
         "url": "https://i0.hdslb.com/bfs/new_dyn/e9df5e3aee1ea90a2cfac700bb99bf84512995925.jpg",
         "src": null,
         "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/e9df5e3aee1ea90a2cfac700bb99bf84512995925.jpg",
@@ -799,14 +875,6 @@
         "url": "https://i0.hdslb.com/bfs/new_dyn/ba2948cb279622813d27c5c10fa3cda1512995925.jpg",
         "src": null,
         "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/ba2948cb279622813d27c5c10fa3cda1512995925.jpg",
-        "srcset": null,
-        "alt": null,
-        "title": null
-      },
-      {
-        "url": "https://i0.hdslb.com/bfs/new_dyn/5d7e3b6db779f3be6b5ee29ab7983f5d512995925.jpg",
-        "src": null,
-        "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/5d7e3b6db779f3be6b5ee29ab7983f5d512995925.jpg",
         "srcset": null,
         "alt": null,
         "title": null
@@ -956,6 +1024,38 @@
         "title": null
       },
       {
+        "url": "https://i0.hdslb.com/bfs/new_dyn/703c4b8b69f9bb437040cf1f4360611b512995925.jpg",
+        "src": null,
+        "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/703c4b8b69f9bb437040cf1f4360611b512995925.jpg",
+        "srcset": null,
+        "alt": null,
+        "title": null
+      },
+      {
+        "url": "https://i0.hdslb.com/bfs/new_dyn/27cc4e2f8b7e0eef556fd47fed10726c512995925.jpg",
+        "src": null,
+        "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/27cc4e2f8b7e0eef556fd47fed10726c512995925.jpg",
+        "srcset": null,
+        "alt": null,
+        "title": null
+      },
+      {
+        "url": "https://i0.hdslb.com/bfs/new_dyn/0ad2f7eed2b6f394822e9c1263986056512995925.jpg",
+        "src": null,
+        "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/0ad2f7eed2b6f394822e9c1263986056512995925.jpg",
+        "srcset": null,
+        "alt": null,
+        "title": null
+      },
+      {
+        "url": "https://i0.hdslb.com/bfs/new_dyn/bcf9b4f1467828b48c819e774513ab23512995925.jpg",
+        "src": null,
+        "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/bcf9b4f1467828b48c819e774513ab23512995925.jpg",
+        "srcset": null,
+        "alt": null,
+        "title": null
+      },
+      {
         "url": "https://i0.hdslb.com/bfs/new_dyn/35a5caad247c59445e02c39d4eabfba4512995925.jpg",
         "src": null,
         "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/35a5caad247c59445e02c39d4eabfba4512995925.jpg",
@@ -991,6 +1091,14 @@
         "url": "https://i0.hdslb.com/bfs/new_dyn/c08be94cb00e2f004925e915e6f3a10b512995925.jpg",
         "src": null,
         "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/c08be94cb00e2f004925e915e6f3a10b512995925.jpg",
+        "srcset": null,
+        "alt": null,
+        "title": null
+      },
+      {
+        "url": "https://i0.hdslb.com/bfs/new_dyn/a1cd6d91d86d5a085f336beed7091cd4512995925.jpg",
+        "src": null,
+        "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/a1cd6d91d86d5a085f336beed7091cd4512995925.jpg",
         "srcset": null,
         "alt": null,
         "title": null
@@ -1324,6 +1432,88 @@
     {
       "recordId": "new:preview:2",
       "title": {
+        "text": "数码宝贝\n青空之证",
+        "lines": [
+          "数码宝贝",
+          "青空之证"
+        ]
+      },
+      "format": {
+        "text": "原创",
+        "lines": [
+          "原创"
+        ]
+      },
+      "release": {
+        "text": "2027春",
+        "lines": [
+          "2027春"
+        ]
+      },
+      "boxOffice": {
+        "text": null,
+        "lines": []
+      },
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ee1a2ca7f06f446dac395a16e8526d6d512995925.jpg",
+          "src": null,
+          "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/ee1a2ca7f06f446dac395a16e8526d6d512995925.jpg",
+          "srcset": null,
+          "alt": null,
+          "title": null
+        }
+      ],
+      "links": [],
+      "raw": {
+        "text": "原创\n2027春\n数码宝贝\n青空之证",
+        "html": "<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_a\">原创</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/ee1a2ca7f06f446dac395a16e8526d6d512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">数码宝贝<br/>青空之证</td></tr></table></div></div>"
+      }
+    },
+    {
+      "recordId": "new:preview:3",
+      "title": {
+        "text": "重兵装型\n女高中生",
+        "lines": [
+          "重兵装型",
+          "女高中生"
+        ]
+      },
+      "format": {
+        "text": "原创",
+        "lines": [
+          "原创"
+        ]
+      },
+      "release": {
+        "text": "2027春",
+        "lines": [
+          "2027春"
+        ]
+      },
+      "boxOffice": {
+        "text": null,
+        "lines": []
+      },
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/3eedb0f688b27581978554e8ba5f75ab512995925.jpg",
+          "src": null,
+          "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/3eedb0f688b27581978554e8ba5f75ab512995925.jpg",
+          "srcset": null,
+          "alt": null,
+          "title": null
+        }
+      ],
+      "links": [],
+      "raw": {
+        "text": "原创\n2027春\n重兵装型\n女高中生",
+        "html": "<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_a\">原创</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/3eedb0f688b27581978554e8ba5f75ab512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">重兵装型<br/>女高中生</td></tr></table></div></div>"
+      }
+    },
+    {
+      "recordId": "new:preview:4",
+      "title": {
         "text": "LONA",
         "lines": [
           "LONA"
@@ -1362,7 +1552,48 @@
       }
     },
     {
-      "recordId": "new:preview:3",
+      "recordId": "new:preview:5",
+      "title": {
+        "text": "墨田企鹅\n恋爱白皮书",
+        "lines": [
+          "墨田企鹅",
+          "恋爱白皮书"
+        ]
+      },
+      "format": {
+        "text": "原创",
+        "lines": [
+          "原创"
+        ]
+      },
+      "release": {
+        "text": "2027春",
+        "lines": [
+          "2027春"
+        ]
+      },
+      "boxOffice": {
+        "text": null,
+        "lines": []
+      },
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/6ece9bbe6324f902fdfbae4e9901482e512995925.jpg",
+          "src": null,
+          "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/6ece9bbe6324f902fdfbae4e9901482e512995925.jpg",
+          "srcset": null,
+          "alt": null,
+          "title": null
+        }
+      ],
+      "links": [],
+      "raw": {
+        "text": "原创\n2027春\n墨田企鹅\n恋爱白皮书",
+        "html": "<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_a\">原创</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/6ece9bbe6324f902fdfbae4e9901482e512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">墨田企鹅<br/>恋爱白皮书</td></tr></table></div></div>"
+      }
+    },
+    {
+      "recordId": "new:preview:6",
       "title": {
         "text": "神乐钵",
         "lines": [
@@ -1402,7 +1633,7 @@
       }
     },
     {
-      "recordId": "new:preview:4",
+      "recordId": "new:preview:7",
       "title": {
         "text": "幼儿园战争",
         "lines": [
@@ -1442,7 +1673,47 @@
       }
     },
     {
-      "recordId": "new:preview:5",
+      "recordId": "new:preview:8",
+      "title": {
+        "text": "税金买的书",
+        "lines": [
+          "税金买的书"
+        ]
+      },
+      "format": {
+        "text": "漫改",
+        "lines": [
+          "漫改"
+        ]
+      },
+      "release": {
+        "text": "2027春",
+        "lines": [
+          "2027春"
+        ]
+      },
+      "boxOffice": {
+        "text": null,
+        "lines": []
+      },
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2105a28ad97567e738627ccc5fcd07cf512995925.jpg",
+          "src": null,
+          "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/2105a28ad97567e738627ccc5fcd07cf512995925.jpg",
+          "srcset": null,
+          "alt": null,
+          "title": null
+        }
+      ],
+      "links": [],
+      "raw": {
+        "text": "漫改\n2027春\n税金买的书",
+        "html": "<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027春</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/2105a28ad97567e738627ccc5fcd07cf512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">税金买的书</td></tr></table></div></div>"
+      }
+    },
+    {
+      "recordId": "new:preview:9",
       "title": {
         "text": "天下第一日本\n最强武士选拔赛",
         "lines": [
@@ -1483,7 +1754,7 @@
       }
     },
     {
-      "recordId": "new:preview:6",
+      "recordId": "new:preview:10",
       "title": {
         "text": "少女之血",
         "lines": [
@@ -1523,7 +1794,7 @@
       }
     },
     {
-      "recordId": "new:preview:7",
+      "recordId": "new:preview:11",
       "title": {
         "text": "命运回溯士",
         "lines": [
@@ -1563,7 +1834,7 @@
       }
     },
     {
-      "recordId": "new:preview:8",
+      "recordId": "new:preview:12",
       "title": {
         "text": "觉醒吧 铲屎官",
         "lines": [
@@ -1603,7 +1874,7 @@
       }
     },
     {
-      "recordId": "new:preview:9",
+      "recordId": "new:preview:13",
       "title": {
         "text": "迷迷糊糊狐狸Q",
         "lines": [
@@ -1643,7 +1914,7 @@
       }
     },
     {
-      "recordId": "new:preview:10",
+      "recordId": "new:preview:14",
       "title": {
         "text": "加奈子的幸福杀手生活",
         "lines": [
@@ -1683,7 +1954,7 @@
       }
     },
     {
-      "recordId": "new:preview:11",
+      "recordId": "new:preview:15",
       "title": {
         "text": "眼镜仔、\n偶尔、是不良",
         "lines": [
@@ -1724,7 +1995,7 @@
       }
     },
     {
-      "recordId": "new:preview:12",
+      "recordId": "new:preview:16",
       "title": {
         "text": "楠木同学\n高中出道失败了",
         "lines": [
@@ -1765,7 +2036,7 @@
       }
     },
     {
-      "recordId": "new:preview:13",
+      "recordId": "new:preview:17",
       "title": {
         "text": "我喜欢的她\n喜欢的人",
         "lines": [
@@ -1806,7 +2077,7 @@
       }
     },
     {
-      "recordId": "new:preview:14",
+      "recordId": "new:preview:18",
       "title": {
         "text": "泪雨和小夜曲",
         "lines": [
@@ -1846,7 +2117,7 @@
       }
     },
     {
-      "recordId": "new:preview:15",
+      "recordId": "new:preview:19",
       "title": {
         "text": "放学后归宅日常",
         "lines": [
@@ -1886,7 +2157,7 @@
       }
     },
     {
-      "recordId": "new:preview:16",
+      "recordId": "new:preview:20",
       "title": {
         "text": "放学后的偶像\n有一个秘密",
         "lines": [
@@ -1927,7 +2198,7 @@
       }
     },
     {
-      "recordId": "new:preview:17",
+      "recordId": "new:preview:21",
       "title": {
         "text": "南家三姐妹\n第5期",
         "lines": [
@@ -1968,7 +2239,7 @@
       }
     },
     {
-      "recordId": "new:preview:18",
+      "recordId": "new:preview:22",
       "title": {
         "text": "摇曳露营△\n第4期",
         "lines": [
@@ -2009,7 +2280,7 @@
       }
     },
     {
-      "recordId": "new:preview:19",
+      "recordId": "new:preview:23",
       "title": {
         "text": "我心里危险的东西\n第3期",
         "lines": [
@@ -2050,7 +2321,7 @@
       }
     },
     {
-      "recordId": "new:preview:20",
+      "recordId": "new:preview:24",
       "title": {
         "text": "跃动青春\n第2期",
         "lines": [
@@ -2091,7 +2362,7 @@
       }
     },
     {
-      "recordId": "new:preview:21",
+      "recordId": "new:preview:25",
       "title": {
         "text": "失忆投捕\n第2期",
         "lines": [
@@ -2132,7 +2403,7 @@
       }
     },
     {
-      "recordId": "new:preview:22",
+      "recordId": "new:preview:26",
       "title": {
         "text": "转生变成史莱姆\n克莱曼Revenge",
         "lines": [
@@ -2173,7 +2444,7 @@
       }
     },
     {
-      "recordId": "new:preview:23",
+      "recordId": "new:preview:27",
       "title": {
         "text": "药屋少女的呢喃\n第3期 Part.2",
         "lines": [
@@ -2214,7 +2485,7 @@
       }
     },
     {
-      "recordId": "new:preview:24",
+      "recordId": "new:preview:28",
       "title": {
         "text": "罗梅莉亚战记\nPart.2",
         "lines": [
@@ -2255,7 +2526,7 @@
       }
     },
     {
-      "recordId": "new:preview:25",
+      "recordId": "new:preview:29",
       "title": {
         "text": "暴食狂战士\n第2期",
         "lines": [
@@ -2296,7 +2567,7 @@
       }
     },
     {
-      "recordId": "new:preview:26",
+      "recordId": "new:preview:30",
       "title": {
         "text": "魔女与佣兵",
         "lines": [
@@ -2336,7 +2607,7 @@
       }
     },
     {
-      "recordId": "new:preview:27",
+      "recordId": "new:preview:31",
       "title": {
         "text": "古书堂事件手帖",
         "lines": [
@@ -2376,7 +2647,7 @@
       }
     },
     {
-      "recordId": "new:preview:28",
+      "recordId": "new:preview:32",
       "title": {
         "text": "Free Fire\nDaybreak",
         "lines": [
@@ -2417,7 +2688,7 @@
       }
     },
     {
-      "recordId": "new:preview:29",
+      "recordId": "new:preview:33",
       "title": {
         "text": "千恋＊万花",
         "lines": [
@@ -2457,7 +2728,7 @@
       }
     },
     {
-      "recordId": "new:preview:30",
+      "recordId": "new:preview:34",
       "title": {
         "text": "鵺之阴阳师",
         "lines": [
@@ -2497,7 +2768,7 @@
       }
     },
     {
-      "recordId": "new:preview:31",
+      "recordId": "new:preview:35",
       "title": {
         "text": "候鸟与蜗牛",
         "lines": [
@@ -2537,7 +2808,47 @@
       }
     },
     {
-      "recordId": "new:preview:32",
+      "recordId": "new:preview:36",
+      "title": {
+        "text": "普普通通轻音部",
+        "lines": [
+          "普普通通轻音部"
+        ]
+      },
+      "format": {
+        "text": "漫改",
+        "lines": [
+          "漫改"
+        ]
+      },
+      "release": {
+        "text": "2027夏",
+        "lines": [
+          "2027夏"
+        ]
+      },
+      "boxOffice": {
+        "text": null,
+        "lines": []
+      },
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/8c68fe9b88ad3db1f124c860b8c62e5a512995925.jpg",
+          "src": null,
+          "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/8c68fe9b88ad3db1f124c860b8c62e5a512995925.jpg",
+          "srcset": null,
+          "alt": null,
+          "title": null
+        }
+      ],
+      "links": [],
+      "raw": {
+        "text": "漫改\n2027夏\n普普通通轻音部",
+        "html": "<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027夏</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/8c68fe9b88ad3db1f124c860b8c62e5a512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">普普通通轻音部</td></tr></table></div></div>"
+      }
+    },
+    {
+      "recordId": "new:preview:37",
       "title": {
         "text": "家里毛茸茸的\n柴犬灵",
         "lines": [
@@ -2578,7 +2889,7 @@
       }
     },
     {
-      "recordId": "new:preview:33",
+      "recordId": "new:preview:38",
       "title": {
         "text": "先进医疗\n和魔法没两样",
         "lines": [
@@ -2619,7 +2930,7 @@
       }
     },
     {
-      "recordId": "new:preview:34",
+      "recordId": "new:preview:39",
       "title": {
         "text": "JOJO的奇妙冒险\n飙马野郎4thｰ6th",
         "lines": [
@@ -2660,7 +2971,7 @@
       }
     },
     {
-      "recordId": "new:preview:35",
+      "recordId": "new:preview:40",
       "title": {
         "text": "转生变成史莱姆\n第4期 Part.2",
         "lines": [
@@ -2701,7 +3012,7 @@
       }
     },
     {
-      "recordId": "new:preview:36",
+      "recordId": "new:preview:41",
       "title": {
         "text": "身为女性向游戏的女主角挑战最强生存剧",
         "lines": [
@@ -2741,7 +3052,7 @@
       }
     },
     {
-      "recordId": "new:preview:37",
+      "recordId": "new:preview:42",
       "title": {
         "text": "新\n超能力魔美",
         "lines": [
@@ -2782,7 +3093,7 @@
       }
     },
     {
-      "recordId": "new:preview:38",
+      "recordId": "new:preview:43",
       "title": {
         "text": "迷宫饭\n第2期",
         "lines": [
@@ -2823,48 +3134,7 @@
       }
     },
     {
-      "recordId": "new:preview:39",
-      "title": {
-        "text": "数码宝贝\n新系列",
-        "lines": [
-          "数码宝贝",
-          "新系列"
-        ]
-      },
-      "format": {
-        "text": "原创",
-        "lines": [
-          "原创"
-        ]
-      },
-      "release": {
-        "text": "2027",
-        "lines": [
-          "2027"
-        ]
-      },
-      "boxOffice": {
-        "text": null,
-        "lines": []
-      },
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/5d7e3b6db779f3be6b5ee29ab7983f5d512995925.jpg",
-          "src": null,
-          "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/5d7e3b6db779f3be6b5ee29ab7983f5d512995925.jpg",
-          "srcset": null,
-          "alt": null,
-          "title": null
-        }
-      ],
-      "links": [],
-      "raw": {
-        "text": "原创\n2027\n数码宝贝\n新系列",
-        "html": "<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_a\">原创</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/5d7e3b6db779f3be6b5ee29ab7983f5d512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">数码宝贝<br/>新系列</td></tr></table></div></div>"
-      }
-    },
-    {
-      "recordId": "new:preview:40",
+      "recordId": "new:preview:44",
       "title": {
         "text": "双重暗影\n光之美少女的女反派们",
         "lines": [
@@ -2905,7 +3175,7 @@
       }
     },
     {
-      "recordId": "new:preview:41",
+      "recordId": "new:preview:45",
       "title": {
         "text": "RE:BEL\nROBOTICA",
         "lines": [
@@ -2946,7 +3216,7 @@
       }
     },
     {
-      "recordId": "new:preview:42",
+      "recordId": "new:preview:46",
       "title": {
         "text": "魔法少女伊莉雅\nFINALE",
         "lines": [
@@ -2987,7 +3257,7 @@
       }
     },
     {
-      "recordId": "new:preview:43",
+      "recordId": "new:preview:47",
       "title": {
         "text": "间谍过家家\n第4期",
         "lines": [
@@ -3028,7 +3298,7 @@
       }
     },
     {
-      "recordId": "new:preview:44",
+      "recordId": "new:preview:48",
       "title": {
         "text": "胆大党\n第3期",
         "lines": [
@@ -3069,7 +3339,7 @@
       }
     },
     {
-      "recordId": "new:preview:45",
+      "recordId": "new:preview:49",
       "title": {
         "text": "憧憬成为魔法少女\n第2期",
         "lines": [
@@ -3110,7 +3380,7 @@
       }
     },
     {
-      "recordId": "new:preview:46",
+      "recordId": "new:preview:50",
       "title": {
         "text": "魔女与使魔\n第2期",
         "lines": [
@@ -3151,7 +3421,7 @@
       }
     },
     {
-      "recordId": "new:preview:47",
+      "recordId": "new:preview:51",
       "title": {
         "text": "迦楠大人的白给\n是恶魔级 第2期",
         "lines": [
@@ -3192,7 +3462,7 @@
       }
     },
     {
-      "recordId": "new:preview:48",
+      "recordId": "new:preview:52",
       "title": {
         "text": "花样少年少女\n第3期",
         "lines": [
@@ -3233,7 +3503,7 @@
       }
     },
     {
-      "recordId": "new:preview:49",
+      "recordId": "new:preview:53",
       "title": {
         "text": "雷霆三人行\n第2期",
         "lines": [
@@ -3274,7 +3544,7 @@
       }
     },
     {
-      "recordId": "new:preview:50",
+      "recordId": "new:preview:54",
       "title": {
         "text": "废渊战鬼\n第2期",
         "lines": [
@@ -3315,7 +3585,7 @@
       }
     },
     {
-      "recordId": "new:preview:51",
+      "recordId": "new:preview:55",
       "title": {
         "text": "黑暗集会\n第2期",
         "lines": [
@@ -3356,7 +3626,7 @@
       }
     },
     {
-      "recordId": "new:preview:52",
+      "recordId": "new:preview:56",
       "title": {
         "text": "新 北斗神拳\nPart.2",
         "lines": [
@@ -3397,7 +3667,7 @@
       }
     },
     {
-      "recordId": "new:preview:53",
+      "recordId": "new:preview:57",
       "title": {
         "text": "新\n乌龙派出所",
         "lines": [
@@ -3438,7 +3708,7 @@
       }
     },
     {
-      "recordId": "new:preview:54",
+      "recordId": "new:preview:58",
       "title": {
         "text": "骨龙的宝贝女儿",
         "lines": [
@@ -3478,7 +3748,7 @@
       }
     },
     {
-      "recordId": "new:preview:55",
+      "recordId": "new:preview:59",
       "title": {
         "text": "索亚菈与魔物之家",
         "lines": [
@@ -3518,7 +3788,7 @@
       }
     },
     {
-      "recordId": "new:preview:56",
+      "recordId": "new:preview:60",
       "title": {
         "text": "吸血十字界",
         "lines": [
@@ -3558,7 +3828,7 @@
       }
     },
     {
-      "recordId": "new:preview:57",
+      "recordId": "new:preview:61",
       "title": {
         "text": "爱寐七公主",
         "lines": [
@@ -3598,7 +3868,167 @@
       }
     },
     {
-      "recordId": "new:preview:58",
+      "recordId": "new:preview:62",
+      "title": {
+        "text": "尾守月美希和奇日常",
+        "lines": [
+          "尾守月美希和奇日常"
+        ]
+      },
+      "format": {
+        "text": "漫改",
+        "lines": [
+          "漫改"
+        ]
+      },
+      "release": {
+        "text": "2027",
+        "lines": [
+          "2027"
+        ]
+      },
+      "boxOffice": {
+        "text": null,
+        "lines": []
+      },
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/703c4b8b69f9bb437040cf1f4360611b512995925.jpg",
+          "src": null,
+          "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/703c4b8b69f9bb437040cf1f4360611b512995925.jpg",
+          "srcset": null,
+          "alt": null,
+          "title": null
+        }
+      ],
+      "links": [],
+      "raw": {
+        "text": "漫改\n2027\n尾守月美希和奇日常",
+        "html": "<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/703c4b8b69f9bb437040cf1f4360611b512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">尾守月美希和奇日常</td></tr></table></div></div>"
+      }
+    },
+    {
+      "recordId": "new:preview:63",
+      "title": {
+        "text": "转生魔女宣告灭亡",
+        "lines": [
+          "转生魔女宣告灭亡"
+        ]
+      },
+      "format": {
+        "text": "漫改",
+        "lines": [
+          "漫改"
+        ]
+      },
+      "release": {
+        "text": "2027",
+        "lines": [
+          "2027"
+        ]
+      },
+      "boxOffice": {
+        "text": null,
+        "lines": []
+      },
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/27cc4e2f8b7e0eef556fd47fed10726c512995925.jpg",
+          "src": null,
+          "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/27cc4e2f8b7e0eef556fd47fed10726c512995925.jpg",
+          "srcset": null,
+          "alt": null,
+          "title": null
+        }
+      ],
+      "links": [],
+      "raw": {
+        "text": "漫改\n2027\n转生魔女宣告灭亡",
+        "html": "<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/27cc4e2f8b7e0eef556fd47fed10726c512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">转生魔女宣告灭亡</td></tr></table></div></div>"
+      }
+    },
+    {
+      "recordId": "new:preview:64",
+      "title": {
+        "text": "黑夜游行",
+        "lines": [
+          "黑夜游行"
+        ]
+      },
+      "format": {
+        "text": "漫改",
+        "lines": [
+          "漫改"
+        ]
+      },
+      "release": {
+        "text": "2027",
+        "lines": [
+          "2027"
+        ]
+      },
+      "boxOffice": {
+        "text": null,
+        "lines": []
+      },
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/0ad2f7eed2b6f394822e9c1263986056512995925.jpg",
+          "src": null,
+          "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/0ad2f7eed2b6f394822e9c1263986056512995925.jpg",
+          "srcset": null,
+          "alt": null,
+          "title": null
+        }
+      ],
+      "links": [],
+      "raw": {
+        "text": "漫改\n2027\n黑夜游行",
+        "html": "<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/0ad2f7eed2b6f394822e9c1263986056512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">黑夜游行</td></tr></table></div></div>"
+      }
+    },
+    {
+      "recordId": "new:preview:65",
+      "title": {
+        "text": "冒牌炼金术师",
+        "lines": [
+          "冒牌炼金术师"
+        ]
+      },
+      "format": {
+        "text": "漫改",
+        "lines": [
+          "漫改"
+        ]
+      },
+      "release": {
+        "text": "2027",
+        "lines": [
+          "2027"
+        ]
+      },
+      "boxOffice": {
+        "text": null,
+        "lines": []
+      },
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/bcf9b4f1467828b48c819e774513ab23512995925.jpg",
+          "src": null,
+          "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/bcf9b4f1467828b48c819e774513ab23512995925.jpg",
+          "srcset": null,
+          "alt": null,
+          "title": null
+        }
+      ],
+      "links": [],
+      "raw": {
+        "text": "漫改\n2027\n冒牌炼金术师",
+        "html": "<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/bcf9b4f1467828b48c819e774513ab23512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">冒牌炼金术师</td></tr></table></div></div>"
+      }
+    },
+    {
+      "recordId": "new:preview:66",
       "title": {
         "text": "魔王军团性怀不轨",
         "lines": [
@@ -3638,7 +4068,7 @@
       }
     },
     {
-      "recordId": "new:preview:59",
+      "recordId": "new:preview:67",
       "title": {
         "text": "战奏教室",
         "lines": [
@@ -3678,7 +4108,7 @@
       }
     },
     {
-      "recordId": "new:preview:60",
+      "recordId": "new:preview:68",
       "title": {
         "text": "望爱前辈是朋友",
         "lines": [
@@ -3718,7 +4148,7 @@
       }
     },
     {
-      "recordId": "new:preview:61",
+      "recordId": "new:preview:69",
       "title": {
         "text": "赌徒银行",
         "lines": [
@@ -3758,7 +4188,7 @@
       }
     },
     {
-      "recordId": "new:preview:62",
+      "recordId": "new:preview:70",
       "title": {
         "text": "胡桃同学\n是人造人",
         "lines": [
@@ -3799,7 +4229,47 @@
       }
     },
     {
-      "recordId": "new:preview:63",
+      "recordId": "new:preview:71",
+      "title": {
+        "text": "春之风暴与怪兽",
+        "lines": [
+          "春之风暴与怪兽"
+        ]
+      },
+      "format": {
+        "text": "漫改",
+        "lines": [
+          "漫改"
+        ]
+      },
+      "release": {
+        "text": "2027",
+        "lines": [
+          "2027"
+        ]
+      },
+      "boxOffice": {
+        "text": null,
+        "lines": []
+      },
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a1cd6d91d86d5a085f336beed7091cd4512995925.jpg",
+          "src": null,
+          "dataSrc": "https://i0.hdslb.com/bfs/new_dyn/a1cd6d91d86d5a085f336beed7091cd4512995925.jpg",
+          "srcset": null,
+          "alt": null,
+          "title": null
+        }
+      ],
+      "links": [],
+      "raw": {
+        "text": "漫改\n2027\n春之风暴与怪兽",
+        "html": "<div style=\"float:left\"><div class=\"future_div\">\n<p class=\"future_type_b\">漫改</p><p class=\"future_date\">2027</p>\n<img data-src=\"https://i0.hdslb.com/bfs/new_dyn/a1cd6d91d86d5a085f336beed7091cd4512995925.jpg\" referrerpolicy=\"no-referrer\" width=\"150px\"/></div><div><table class=\"future_table\"><tr class=\"future_tr\">\n<td class=\"future_title_\">春之风暴与怪兽</td></tr></table></div></div>"
+      }
+    },
+    {
+      "recordId": "new:preview:72",
       "title": {
         "text": "25时 赤坂见",
         "lines": [
@@ -3839,7 +4309,7 @@
       }
     },
     {
-      "recordId": "new:preview:64",
+      "recordId": "new:preview:73",
       "title": {
         "text": "致性别为\n蒙娜丽莎的你",
         "lines": [
@@ -3880,7 +4350,7 @@
       }
     },
     {
-      "recordId": "new:preview:65",
+      "recordId": "new:preview:74",
       "title": {
         "text": "无法发声的少女\n觉得她太过温柔",
         "lines": [
@@ -3921,7 +4391,7 @@
       }
     },
     {
-      "recordId": "new:preview:66",
+      "recordId": "new:preview:75",
       "title": {
         "text": "思密录音室",
         "lines": [
@@ -3961,7 +4431,7 @@
       }
     },
     {
-      "recordId": "new:preview:67",
+      "recordId": "new:preview:76",
       "title": {
         "text": "当铺千金的珠宝盒",
         "lines": [
@@ -4001,7 +4471,7 @@
       }
     },
     {
-      "recordId": "new:preview:68",
+      "recordId": "new:preview:77",
       "title": {
         "text": "事实有时是谎言",
         "lines": [
@@ -4041,7 +4511,7 @@
       }
     },
     {
-      "recordId": "new:preview:69",
+      "recordId": "new:preview:78",
       "title": {
         "text": "实衣与山田小姐",
         "lines": [
@@ -4081,7 +4551,7 @@
       }
     },
     {
-      "recordId": "new:preview:70",
+      "recordId": "new:preview:79",
       "title": {
         "text": "恋爱吧\n冒牌天使",
         "lines": [
@@ -4122,7 +4592,7 @@
       }
     },
     {
-      "recordId": "new:preview:71",
+      "recordId": "new:preview:80",
       "title": {
         "text": "再婚皇后",
         "lines": [
@@ -4162,7 +4632,7 @@
       }
     },
     {
-      "recordId": "new:preview:72",
+      "recordId": "new:preview:81",
       "title": {
         "text": "少年佣兵",
         "lines": [
@@ -4202,7 +4672,7 @@
       }
     },
     {
-      "recordId": "new:preview:73",
+      "recordId": "new:preview:82",
       "title": {
         "text": "斗神转生记",
         "lines": [
@@ -4242,7 +4712,7 @@
       }
     },
     {
-      "recordId": "new:preview:74",
+      "recordId": "new:preview:83",
       "title": {
         "text": "偕云前往北北西",
         "lines": [
@@ -4282,7 +4752,7 @@
       }
     },
     {
-      "recordId": "new:preview:75",
+      "recordId": "new:preview:84",
       "title": {
         "text": "摇滚动画魂",
         "lines": [
@@ -4322,7 +4792,7 @@
       }
     },
     {
-      "recordId": "new:preview:76",
+      "recordId": "new:preview:85",
       "title": {
         "text": "雨夜之月",
         "lines": [
@@ -4362,7 +4832,7 @@
       }
     },
     {
-      "recordId": "new:preview:77",
+      "recordId": "new:preview:86",
       "title": {
         "text": "幻影敢死队",
         "lines": [
@@ -4402,7 +4872,7 @@
       }
     },
     {
-      "recordId": "new:preview:78",
+      "recordId": "new:preview:87",
       "title": {
         "text": "国王的求婚",
         "lines": [
@@ -4442,7 +4912,7 @@
       }
     },
     {
-      "recordId": "new:preview:79",
+      "recordId": "new:preview:88",
       "title": {
         "text": "BLADE & BASTARD",
         "lines": [
@@ -4482,7 +4952,7 @@
       }
     },
     {
-      "recordId": "new:preview:80",
+      "recordId": "new:preview:89",
       "title": {
         "text": "恶役千金的真面目",
         "lines": [
@@ -4522,7 +4992,7 @@
       }
     },
     {
-      "recordId": "new:preview:81",
+      "recordId": "new:preview:90",
       "title": {
         "text": "惨遭定罪99次的\n轮回千金 今生竟是\n备受宠爱模式",
         "lines": [
@@ -4564,7 +5034,7 @@
       }
     },
     {
-      "recordId": "new:preview:82",
+      "recordId": "new:preview:91",
       "title": {
         "text": "反派千金流放后\n利用教会改革美食\n过上悠然的修女生活",
         "lines": [
@@ -4606,7 +5076,7 @@
       }
     },
     {
-      "recordId": "new:preview:83",
+      "recordId": "new:preview:92",
       "title": {
         "text": "不知我的死亡Flag将于何处停止",
         "lines": [
@@ -4646,7 +5116,7 @@
       }
     },
     {
-      "recordId": "new:preview:84",
+      "recordId": "new:preview:93",
       "title": {
         "text": "那个人 后来…",
         "lines": [
@@ -4686,7 +5156,7 @@
       }
     },
     {
-      "recordId": "new:preview:85",
+      "recordId": "new:preview:94",
       "title": {
         "text": "自不幸开始的最强",
         "lines": [
@@ -4726,7 +5196,7 @@
       }
     },
     {
-      "recordId": "new:preview:86",
+      "recordId": "new:preview:95",
       "title": {
         "text": "Destiny Unchain Online",
         "lines": [
@@ -4766,7 +5236,7 @@
       }
     },
     {
-      "recordId": "new:preview:87",
+      "recordId": "new:preview:96",
       "title": {
         "text": "最弱的我\n用穿墙bug变强",
         "lines": [
@@ -4807,7 +5277,7 @@
       }
     },
     {
-      "recordId": "new:preview:88",
+      "recordId": "new:preview:97",
       "title": {
         "text": "关于我吃了怪物肉登上王位这档事",
         "lines": [
@@ -4847,7 +5317,7 @@
       }
     },
     {
-      "recordId": "new:preview:89",
+      "recordId": "new:preview:98",
       "title": {
         "text": "没有得到回报的村民A\n被贵族捡来溺爱\n而觉醒神技能",
         "lines": [
@@ -4889,7 +5359,7 @@
       }
     },
     {
-      "recordId": "new:preview:90",
+      "recordId": "new:preview:99",
       "title": {
         "text": "不时轻声地以俄语遮羞的邻座艾莉同学 第2期",
         "lines": [
@@ -4929,7 +5399,7 @@
       }
     },
     {
-      "recordId": "new:preview:91",
+      "recordId": "new:preview:100",
       "title": {
         "text": "GATE2\n奇幻海上自卫队",
         "lines": [
@@ -4970,7 +5440,7 @@
       }
     },
     {
-      "recordId": "new:preview:92",
+      "recordId": "new:preview:101",
       "title": {
         "text": "欢迎来到实力至上主义教室 第5期",
         "lines": [
@@ -5010,7 +5480,7 @@
       }
     },
     {
-      "recordId": "new:preview:93",
+      "recordId": "new:preview:102",
       "title": {
         "text": "为美好的世界\n献上祝福 第4期",
         "lines": [
@@ -5051,7 +5521,7 @@
       }
     },
     {
-      "recordId": "new:preview:94",
+      "recordId": "new:preview:103",
       "title": {
         "text": "盾之勇者成名录\n第5期",
         "lines": [
@@ -5092,7 +5562,7 @@
       }
     },
     {
-      "recordId": "new:preview:95",
+      "recordId": "new:preview:104",
       "title": {
         "text": "无职转生\n第3期 Part.2",
         "lines": [
@@ -5133,7 +5603,7 @@
       }
     },
     {
-      "recordId": "new:preview:96",
+      "recordId": "new:preview:105",
       "title": {
         "text": "死亡搁浅\n隔离",
         "lines": [
@@ -5174,7 +5644,7 @@
       }
     },
     {
-      "recordId": "new:preview:97",
+      "recordId": "new:preview:106",
       "title": {
         "text": "不死不幸\n第2期",
         "lines": [
@@ -5254,6 +5724,50 @@
             ],
             "rowspan": null,
             "colspan": null,
+            "text": "数码宝贝\n青空之证",
+            "html": "<td class=\"future_title_\">数码宝贝<br/>青空之证</td>",
+            "links": [],
+            "images": []
+          }
+        ]
+      ]
+    },
+    {
+      "index": 3,
+      "classes": [
+        "future_table"
+      ],
+      "cells": [
+        [
+          {
+            "tag": "td",
+            "classes": [
+              "future_title_"
+            ],
+            "rowspan": null,
+            "colspan": null,
+            "text": "重兵装型\n女高中生",
+            "html": "<td class=\"future_title_\">重兵装型<br/>女高中生</td>",
+            "links": [],
+            "images": []
+          }
+        ]
+      ]
+    },
+    {
+      "index": 4,
+      "classes": [
+        "future_table"
+      ],
+      "cells": [
+        [
+          {
+            "tag": "td",
+            "classes": [
+              "future_title_"
+            ],
+            "rowspan": null,
+            "colspan": null,
             "text": "LONA",
             "html": "<td class=\"future_title_\">LONA</td>",
             "links": [],
@@ -5263,7 +5777,29 @@
       ]
     },
     {
-      "index": 3,
+      "index": 5,
+      "classes": [
+        "future_table"
+      ],
+      "cells": [
+        [
+          {
+            "tag": "td",
+            "classes": [
+              "future_title_"
+            ],
+            "rowspan": null,
+            "colspan": null,
+            "text": "墨田企鹅\n恋爱白皮书",
+            "html": "<td class=\"future_title_\">墨田企鹅<br/>恋爱白皮书</td>",
+            "links": [],
+            "images": []
+          }
+        ]
+      ]
+    },
+    {
+      "index": 6,
       "classes": [
         "future_table"
       ],
@@ -5285,7 +5821,7 @@
       ]
     },
     {
-      "index": 4,
+      "index": 7,
       "classes": [
         "future_table"
       ],
@@ -5307,7 +5843,29 @@
       ]
     },
     {
-      "index": 5,
+      "index": 8,
+      "classes": [
+        "future_table"
+      ],
+      "cells": [
+        [
+          {
+            "tag": "td",
+            "classes": [
+              "future_title_"
+            ],
+            "rowspan": null,
+            "colspan": null,
+            "text": "税金买的书",
+            "html": "<td class=\"future_title_\">税金买的书</td>",
+            "links": [],
+            "images": []
+          }
+        ]
+      ]
+    },
+    {
+      "index": 9,
       "classes": [
         "future_table"
       ],
@@ -5329,7 +5887,7 @@
       ]
     },
     {
-      "index": 6,
+      "index": 10,
       "classes": [
         "future_table"
       ],
@@ -5351,7 +5909,7 @@
       ]
     },
     {
-      "index": 7,
+      "index": 11,
       "classes": [
         "future_table"
       ],
@@ -5373,7 +5931,7 @@
       ]
     },
     {
-      "index": 8,
+      "index": 12,
       "classes": [
         "future_table"
       ],
@@ -5395,7 +5953,7 @@
       ]
     },
     {
-      "index": 9,
+      "index": 13,
       "classes": [
         "future_table"
       ],
@@ -5417,7 +5975,7 @@
       ]
     },
     {
-      "index": 10,
+      "index": 14,
       "classes": [
         "future_table"
       ],
@@ -5439,7 +5997,7 @@
       ]
     },
     {
-      "index": 11,
+      "index": 15,
       "classes": [
         "future_table"
       ],
@@ -5461,7 +6019,7 @@
       ]
     },
     {
-      "index": 12,
+      "index": 16,
       "classes": [
         "future_table"
       ],
@@ -5483,7 +6041,7 @@
       ]
     },
     {
-      "index": 13,
+      "index": 17,
       "classes": [
         "future_table"
       ],
@@ -5505,7 +6063,7 @@
       ]
     },
     {
-      "index": 14,
+      "index": 18,
       "classes": [
         "future_table"
       ],
@@ -5527,7 +6085,7 @@
       ]
     },
     {
-      "index": 15,
+      "index": 19,
       "classes": [
         "future_table"
       ],
@@ -5549,7 +6107,7 @@
       ]
     },
     {
-      "index": 16,
+      "index": 20,
       "classes": [
         "future_table"
       ],
@@ -5571,7 +6129,7 @@
       ]
     },
     {
-      "index": 17,
+      "index": 21,
       "classes": [
         "future_table"
       ],
@@ -5593,7 +6151,7 @@
       ]
     },
     {
-      "index": 18,
+      "index": 22,
       "classes": [
         "future_table"
       ],
@@ -5615,7 +6173,7 @@
       ]
     },
     {
-      "index": 19,
+      "index": 23,
       "classes": [
         "future_table"
       ],
@@ -5637,7 +6195,7 @@
       ]
     },
     {
-      "index": 20,
+      "index": 24,
       "classes": [
         "future_table"
       ],
@@ -5659,7 +6217,7 @@
       ]
     },
     {
-      "index": 21,
+      "index": 25,
       "classes": [
         "future_table"
       ],
@@ -5681,7 +6239,7 @@
       ]
     },
     {
-      "index": 22,
+      "index": 26,
       "classes": [
         "future_table"
       ],
@@ -5703,7 +6261,7 @@
       ]
     },
     {
-      "index": 23,
+      "index": 27,
       "classes": [
         "future_table"
       ],
@@ -5725,7 +6283,7 @@
       ]
     },
     {
-      "index": 24,
+      "index": 28,
       "classes": [
         "future_table"
       ],
@@ -5747,7 +6305,7 @@
       ]
     },
     {
-      "index": 25,
+      "index": 29,
       "classes": [
         "future_table"
       ],
@@ -5769,7 +6327,7 @@
       ]
     },
     {
-      "index": 26,
+      "index": 30,
       "classes": [
         "future_table"
       ],
@@ -5791,7 +6349,7 @@
       ]
     },
     {
-      "index": 27,
+      "index": 31,
       "classes": [
         "future_table"
       ],
@@ -5813,7 +6371,7 @@
       ]
     },
     {
-      "index": 28,
+      "index": 32,
       "classes": [
         "future_table"
       ],
@@ -5835,7 +6393,7 @@
       ]
     },
     {
-      "index": 29,
+      "index": 33,
       "classes": [
         "future_table"
       ],
@@ -5857,7 +6415,7 @@
       ]
     },
     {
-      "index": 30,
+      "index": 34,
       "classes": [
         "future_table"
       ],
@@ -5879,7 +6437,7 @@
       ]
     },
     {
-      "index": 31,
+      "index": 35,
       "classes": [
         "future_table"
       ],
@@ -5901,7 +6459,29 @@
       ]
     },
     {
-      "index": 32,
+      "index": 36,
+      "classes": [
+        "future_table"
+      ],
+      "cells": [
+        [
+          {
+            "tag": "td",
+            "classes": [
+              "future_title_"
+            ],
+            "rowspan": null,
+            "colspan": null,
+            "text": "普普通通轻音部",
+            "html": "<td class=\"future_title_\">普普通通轻音部</td>",
+            "links": [],
+            "images": []
+          }
+        ]
+      ]
+    },
+    {
+      "index": 37,
       "classes": [
         "future_table"
       ],
@@ -5923,7 +6503,7 @@
       ]
     },
     {
-      "index": 33,
+      "index": 38,
       "classes": [
         "future_table"
       ],
@@ -5945,7 +6525,7 @@
       ]
     },
     {
-      "index": 34,
+      "index": 39,
       "classes": [
         "future_table"
       ],
@@ -5967,7 +6547,7 @@
       ]
     },
     {
-      "index": 35,
+      "index": 40,
       "classes": [
         "future_table"
       ],
@@ -5989,7 +6569,7 @@
       ]
     },
     {
-      "index": 36,
+      "index": 41,
       "classes": [
         "future_table"
       ],
@@ -6011,7 +6591,7 @@
       ]
     },
     {
-      "index": 37,
+      "index": 42,
       "classes": [
         "future_table"
       ],
@@ -6033,7 +6613,7 @@
       ]
     },
     {
-      "index": 38,
+      "index": 43,
       "classes": [
         "future_table"
       ],
@@ -6055,29 +6635,7 @@
       ]
     },
     {
-      "index": 39,
-      "classes": [
-        "future_table"
-      ],
-      "cells": [
-        [
-          {
-            "tag": "td",
-            "classes": [
-              "future_title_"
-            ],
-            "rowspan": null,
-            "colspan": null,
-            "text": "数码宝贝\n新系列",
-            "html": "<td class=\"future_title_\">数码宝贝<br/>新系列</td>",
-            "links": [],
-            "images": []
-          }
-        ]
-      ]
-    },
-    {
-      "index": 40,
+      "index": 44,
       "classes": [
         "future_table"
       ],
@@ -6099,7 +6657,7 @@
       ]
     },
     {
-      "index": 41,
+      "index": 45,
       "classes": [
         "future_table"
       ],
@@ -6121,7 +6679,7 @@
       ]
     },
     {
-      "index": 42,
+      "index": 46,
       "classes": [
         "future_table"
       ],
@@ -6143,7 +6701,7 @@
       ]
     },
     {
-      "index": 43,
+      "index": 47,
       "classes": [
         "future_table"
       ],
@@ -6165,7 +6723,7 @@
       ]
     },
     {
-      "index": 44,
+      "index": 48,
       "classes": [
         "future_table"
       ],
@@ -6187,7 +6745,7 @@
       ]
     },
     {
-      "index": 45,
+      "index": 49,
       "classes": [
         "future_table"
       ],
@@ -6209,7 +6767,7 @@
       ]
     },
     {
-      "index": 46,
+      "index": 50,
       "classes": [
         "future_table"
       ],
@@ -6231,7 +6789,7 @@
       ]
     },
     {
-      "index": 47,
+      "index": 51,
       "classes": [
         "future_table"
       ],
@@ -6253,7 +6811,7 @@
       ]
     },
     {
-      "index": 48,
+      "index": 52,
       "classes": [
         "future_table"
       ],
@@ -6275,7 +6833,7 @@
       ]
     },
     {
-      "index": 49,
+      "index": 53,
       "classes": [
         "future_table"
       ],
@@ -6297,7 +6855,7 @@
       ]
     },
     {
-      "index": 50,
+      "index": 54,
       "classes": [
         "future_table"
       ],
@@ -6319,7 +6877,7 @@
       ]
     },
     {
-      "index": 51,
+      "index": 55,
       "classes": [
         "future_table"
       ],
@@ -6341,7 +6899,7 @@
       ]
     },
     {
-      "index": 52,
+      "index": 56,
       "classes": [
         "future_table"
       ],
@@ -6363,7 +6921,7 @@
       ]
     },
     {
-      "index": 53,
+      "index": 57,
       "classes": [
         "future_table"
       ],
@@ -6385,7 +6943,7 @@
       ]
     },
     {
-      "index": 54,
+      "index": 58,
       "classes": [
         "future_table"
       ],
@@ -6407,7 +6965,7 @@
       ]
     },
     {
-      "index": 55,
+      "index": 59,
       "classes": [
         "future_table"
       ],
@@ -6429,7 +6987,7 @@
       ]
     },
     {
-      "index": 56,
+      "index": 60,
       "classes": [
         "future_table"
       ],
@@ -6451,7 +7009,7 @@
       ]
     },
     {
-      "index": 57,
+      "index": 61,
       "classes": [
         "future_table"
       ],
@@ -6473,7 +7031,95 @@
       ]
     },
     {
-      "index": 58,
+      "index": 62,
+      "classes": [
+        "future_table"
+      ],
+      "cells": [
+        [
+          {
+            "tag": "td",
+            "classes": [
+              "future_title_"
+            ],
+            "rowspan": null,
+            "colspan": null,
+            "text": "尾守月美希和奇日常",
+            "html": "<td class=\"future_title_\">尾守月美希和奇日常</td>",
+            "links": [],
+            "images": []
+          }
+        ]
+      ]
+    },
+    {
+      "index": 63,
+      "classes": [
+        "future_table"
+      ],
+      "cells": [
+        [
+          {
+            "tag": "td",
+            "classes": [
+              "future_title_"
+            ],
+            "rowspan": null,
+            "colspan": null,
+            "text": "转生魔女宣告灭亡",
+            "html": "<td class=\"future_title_\">转生魔女宣告灭亡</td>",
+            "links": [],
+            "images": []
+          }
+        ]
+      ]
+    },
+    {
+      "index": 64,
+      "classes": [
+        "future_table"
+      ],
+      "cells": [
+        [
+          {
+            "tag": "td",
+            "classes": [
+              "future_title_"
+            ],
+            "rowspan": null,
+            "colspan": null,
+            "text": "黑夜游行",
+            "html": "<td class=\"future_title_\">黑夜游行</td>",
+            "links": [],
+            "images": []
+          }
+        ]
+      ]
+    },
+    {
+      "index": 65,
+      "classes": [
+        "future_table"
+      ],
+      "cells": [
+        [
+          {
+            "tag": "td",
+            "classes": [
+              "future_title_"
+            ],
+            "rowspan": null,
+            "colspan": null,
+            "text": "冒牌炼金术师",
+            "html": "<td class=\"future_title_\">冒牌炼金术师</td>",
+            "links": [],
+            "images": []
+          }
+        ]
+      ]
+    },
+    {
+      "index": 66,
       "classes": [
         "future_table"
       ],
@@ -6495,7 +7141,7 @@
       ]
     },
     {
-      "index": 59,
+      "index": 67,
       "classes": [
         "future_table"
       ],
@@ -6517,7 +7163,7 @@
       ]
     },
     {
-      "index": 60,
+      "index": 68,
       "classes": [
         "future_table"
       ],
@@ -6539,7 +7185,7 @@
       ]
     },
     {
-      "index": 61,
+      "index": 69,
       "classes": [
         "future_table"
       ],
@@ -6561,7 +7207,7 @@
       ]
     },
     {
-      "index": 62,
+      "index": 70,
       "classes": [
         "future_table"
       ],
@@ -6583,7 +7229,29 @@
       ]
     },
     {
-      "index": 63,
+      "index": 71,
+      "classes": [
+        "future_table"
+      ],
+      "cells": [
+        [
+          {
+            "tag": "td",
+            "classes": [
+              "future_title_"
+            ],
+            "rowspan": null,
+            "colspan": null,
+            "text": "春之风暴与怪兽",
+            "html": "<td class=\"future_title_\">春之风暴与怪兽</td>",
+            "links": [],
+            "images": []
+          }
+        ]
+      ]
+    },
+    {
+      "index": 72,
       "classes": [
         "future_table"
       ],
@@ -6605,7 +7273,7 @@
       ]
     },
     {
-      "index": 64,
+      "index": 73,
       "classes": [
         "future_table"
       ],
@@ -6627,7 +7295,7 @@
       ]
     },
     {
-      "index": 65,
+      "index": 74,
       "classes": [
         "future_table"
       ],
@@ -6649,7 +7317,7 @@
       ]
     },
     {
-      "index": 66,
+      "index": 75,
       "classes": [
         "future_table"
       ],
@@ -6671,7 +7339,7 @@
       ]
     },
     {
-      "index": 67,
+      "index": 76,
       "classes": [
         "future_table"
       ],
@@ -6693,7 +7361,7 @@
       ]
     },
     {
-      "index": 68,
+      "index": 77,
       "classes": [
         "future_table"
       ],
@@ -6715,7 +7383,7 @@
       ]
     },
     {
-      "index": 69,
+      "index": 78,
       "classes": [
         "future_table"
       ],
@@ -6737,7 +7405,7 @@
       ]
     },
     {
-      "index": 70,
+      "index": 79,
       "classes": [
         "future_table"
       ],
@@ -6759,7 +7427,7 @@
       ]
     },
     {
-      "index": 71,
+      "index": 80,
       "classes": [
         "future_table"
       ],
@@ -6781,7 +7449,7 @@
       ]
     },
     {
-      "index": 72,
+      "index": 81,
       "classes": [
         "future_table"
       ],
@@ -6803,7 +7471,7 @@
       ]
     },
     {
-      "index": 73,
+      "index": 82,
       "classes": [
         "future_table"
       ],
@@ -6825,7 +7493,7 @@
       ]
     },
     {
-      "index": 74,
+      "index": 83,
       "classes": [
         "future_table"
       ],
@@ -6847,7 +7515,7 @@
       ]
     },
     {
-      "index": 75,
+      "index": 84,
       "classes": [
         "future_table"
       ],
@@ -6869,7 +7537,7 @@
       ]
     },
     {
-      "index": 76,
+      "index": 85,
       "classes": [
         "future_table"
       ],
@@ -6891,7 +7559,7 @@
       ]
     },
     {
-      "index": 77,
+      "index": 86,
       "classes": [
         "future_table"
       ],
@@ -6913,7 +7581,7 @@
       ]
     },
     {
-      "index": 78,
+      "index": 87,
       "classes": [
         "future_table"
       ],
@@ -6935,7 +7603,7 @@
       ]
     },
     {
-      "index": 79,
+      "index": 88,
       "classes": [
         "future_table"
       ],
@@ -6957,7 +7625,7 @@
       ]
     },
     {
-      "index": 80,
+      "index": 89,
       "classes": [
         "future_table"
       ],
@@ -6979,7 +7647,7 @@
       ]
     },
     {
-      "index": 81,
+      "index": 90,
       "classes": [
         "future_table"
       ],
@@ -7001,7 +7669,7 @@
       ]
     },
     {
-      "index": 82,
+      "index": 91,
       "classes": [
         "future_table"
       ],
@@ -7023,7 +7691,7 @@
       ]
     },
     {
-      "index": 83,
+      "index": 92,
       "classes": [
         "future_table"
       ],
@@ -7045,7 +7713,7 @@
       ]
     },
     {
-      "index": 84,
+      "index": 93,
       "classes": [
         "future_table"
       ],
@@ -7067,7 +7735,7 @@
       ]
     },
     {
-      "index": 85,
+      "index": 94,
       "classes": [
         "future_table"
       ],
@@ -7089,7 +7757,7 @@
       ]
     },
     {
-      "index": 86,
+      "index": 95,
       "classes": [
         "future_table"
       ],
@@ -7111,7 +7779,7 @@
       ]
     },
     {
-      "index": 87,
+      "index": 96,
       "classes": [
         "future_table"
       ],
@@ -7133,7 +7801,7 @@
       ]
     },
     {
-      "index": 88,
+      "index": 97,
       "classes": [
         "future_table"
       ],
@@ -7155,7 +7823,7 @@
       ]
     },
     {
-      "index": 89,
+      "index": 98,
       "classes": [
         "future_table"
       ],
@@ -7177,7 +7845,7 @@
       ]
     },
     {
-      "index": 90,
+      "index": 99,
       "classes": [
         "future_table"
       ],
@@ -7199,7 +7867,7 @@
       ]
     },
     {
-      "index": 91,
+      "index": 100,
       "classes": [
         "future_table"
       ],
@@ -7221,7 +7889,7 @@
       ]
     },
     {
-      "index": 92,
+      "index": 101,
       "classes": [
         "future_table"
       ],
@@ -7243,7 +7911,7 @@
       ]
     },
     {
-      "index": 93,
+      "index": 102,
       "classes": [
         "future_table"
       ],
@@ -7265,7 +7933,7 @@
       ]
     },
     {
-      "index": 94,
+      "index": 103,
       "classes": [
         "future_table"
       ],
@@ -7287,7 +7955,7 @@
       ]
     },
     {
-      "index": 95,
+      "index": 104,
       "classes": [
         "future_table"
       ],
@@ -7309,7 +7977,7 @@
       ]
     },
     {
-      "index": 96,
+      "index": 105,
       "classes": [
         "future_table"
       ],
@@ -7331,7 +7999,7 @@
       ]
     },
     {
-      "index": 97,
+      "index": 106,
       "classes": [
         "future_table"
       ],
@@ -7356,7 +8024,7 @@
   "quality": {
     "introductionCount": 0,
     "lineupCount": 0,
-    "previewCount": 97,
+    "previewCount": 106,
     "specialCount": 0,
     "movieCount": 0,
     "claimedIntroductionCounts": [],
