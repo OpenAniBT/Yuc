@@ -641,7 +641,7 @@
       "title": "2027年1月新番表",
       "jsonPath": "pages/202701.json",
       "rawHtmlPath": "raw/202701.html",
-      "htmlSha256": "910176b750bbbd802b8cf084e854e8c438f6574912daf976ecfe3c1008584808",
+      "htmlSha256": "698269ac37c660dcc18f532c356760acda8b0545dfcbfa84ed97bf0597fd77a2",
       "counts": {
         "introductions": 63,
         "lineup": 0,
@@ -692,11 +692,11 @@
       "title": "新番卫星观测站",
       "jsonPath": "pages/new.json",
       "rawHtmlPath": "raw/new.html",
-      "htmlSha256": "8f04aee5309613a8a392c71b8a81036356e235fb9947cf7aae107ca247e54f82",
+      "htmlSha256": "7faf2f9c16de96f26023c777f4b34152e930addb7d19f6be476b8710b9220a6d",
       "counts": {
         "introductions": 0,
         "lineup": 0,
-        "previews": 106,
+        "previews": 110,
         "specials": 0,
         "movies": 0
       },
@@ -723,7 +723,7 @@
   "totals": {
     "introductions": 1700,
     "lineup": 1174,
-    "previews": 141,
+    "previews": 145,
     "specials": 367,
     "movies": 76
   }
