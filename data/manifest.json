@@ -692,11 +692,11 @@
       "title": "新番卫星观测站",
       "jsonPath": "pages/new.json",
       "rawHtmlPath": "raw/new.html",
-      "htmlSha256": "0b97ec1978577124588690485845a4fcb1028f0cd7b6fdcac7668ff96b8cb687",
+      "htmlSha256": "11375e93f197ef26e8278c44ce8803532a983d43100e2368c53bb081a89481ae",
       "counts": {
         "introductions": 0,
         "lineup": 0,
-        "previews": 118,
+        "previews": 121,
         "specials": 0,
         "movies": 0
       },
@@ -723,7 +723,7 @@
   "totals": {
     "introductions": 1700,
     "lineup": 1174,
-    "previews": 153,
+    "previews": 156,
     "specials": 384,
     "movies": 76
   }
