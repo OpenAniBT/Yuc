@@ -111,9 +111,9 @@
     {
       "url": "https://yuc.wiki/",
       "httpStatus": 200,
-      "retrievedAt": "2026-12-10T03:00:02+00:00",
-      "etag": "\"6b196165-71c7\"",
-      "lastModified": "Wed, 09 Dec 2026 14:10:45 GMT",
+      "retrievedAt": "2026-12-22T00:34:32+00:00",
+      "etag": "\"6b29aef3-71c7\"",
+      "lastModified": "Mon, 21 Dec 2026 22:57:55 GMT",
       "contentType": "text/html; charset=utf-8",
       "transport": {
         "tlsVerified": true,
@@ -121,7 +121,7 @@
         "connectAddress": null
       },
       "path": "raw/discovery/homepage.html",
-      "sha256": "542fbc0488ffd388208bd831a180c5f72d58d88aa610167dd6aa75bec7b17864"
+      "sha256": "ea81ae50f4d320d8d8cacc3e81f4f21bdf290af497dc9bec80567783e8c29e0c"
     },
     {
       "path": "raw/discovery/robots.txt",
@@ -641,7 +641,7 @@
       "title": "2027年1月新番表",
       "jsonPath": "pages/202701.json",
       "rawHtmlPath": "raw/202701.html",
-      "htmlSha256": "cf2617d13836ecbf0c8b64e53086aff5afd5f47a573ed5d71d28bb1676ed3df8",
+      "htmlSha256": "838d32d99f08555d0ef99137f1cd4437500666c146b34ff0b14047dbdf5ba611",
       "counts": {
         "introductions": 63,
         "lineup": 0,
@@ -658,7 +658,7 @@
       "title": "長門番堂\nYuc's Anime List",
       "jsonPath": "pages/index.json",
       "rawHtmlPath": "raw/index.html",
-      "htmlSha256": "b83e578f59f8db3ea6210ab41f34fb39563629b15fa51bfbe606c91f8c84e531",
+      "htmlSha256": "b7d07d83246c95336854caf7f16eb3eb66e093631c08cf6cb9b8c651df1cef64",
       "counts": {
         "introductions": 0,
         "lineup": 0,
@@ -709,12 +709,12 @@
       "title": "Movie/OVA/OAD/SP etc.",
       "jsonPath": "pages/sp.json",
       "rawHtmlPath": "raw/sp.html",
-      "htmlSha256": "d0134000ae79a173bd021953ca68cc64190bd05d9e1871d8d43dfb2eef22aa93",
+      "htmlSha256": "bb2d35e210c4d90ce0ebffcfd02bd0a7fdca340ebb279904c2578a0c19f9b699",
       "counts": {
         "introductions": 0,
         "lineup": 0,
         "previews": 0,
-        "specials": 367,
+        "specials": 384,
         "movies": 0
       },
       "warnings": []
@@ -724,7 +724,7 @@
     "introductions": 1700,
     "lineup": 1174,
     "previews": 153,
-    "specials": 367,
+    "specials": 384,
     "movies": 76
   }
 }
