@@ -607,7 +607,7 @@
       "title": "2026年7月新番表",
       "jsonPath": "pages/202607.json",
       "rawHtmlPath": "raw/202607.html",
-      "htmlSha256": "83ff3d17f56e407c7a7140c138e9c1a358fa46658168b1c7b845aed71a8edc00",
+      "htmlSha256": "4f56c11d20ae0ae2d380b9c52e863cd1a050fd8f913dc91db092bd72c8e52296",
       "counts": {
         "introductions": 66,
         "lineup": 80,
@@ -624,10 +624,10 @@
       "title": "2026年10月新番表",
       "jsonPath": "pages/202610.json",
       "rawHtmlPath": "raw/202610.html",
-      "htmlSha256": "e58b5c709a06406bd1d407a15ab6075a07b63a1d2ceab3604197e707d72c091f",
+      "htmlSha256": "c7bbc600cbc6b4fb7355e833eeeaf7be78e0ee182de9c579371df60b0d889ef4",
       "counts": {
         "introductions": 69,
-        "lineup": 72,
+        "lineup": 73,
         "previews": 5,
         "specials": 0,
         "movies": 0
@@ -641,10 +641,10 @@
       "title": "2027年1月新番表",
       "jsonPath": "pages/202701.json",
       "rawHtmlPath": "raw/202701.html",
-      "htmlSha256": "b402cc70cb080d88186cc0496940db85406e4e8edbbc41377d04c62af568efe9",
+      "htmlSha256": "f7b6461f4e12795a1796b624f4732c804380392170d5c8b40d913282fc1d127e",
       "counts": {
         "introductions": 63,
-        "lineup": 0,
+        "lineup": 75,
         "previews": 11,
         "specials": 0,
         "movies": 0
@@ -722,7 +722,7 @@
   ],
   "totals": {
     "introductions": 1700,
-    "lineup": 1174,
+    "lineup": 1250,
     "previews": 160,
     "specials": 384,
     "movies": 76
