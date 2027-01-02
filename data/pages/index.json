@@ -4,9 +4,9 @@
   "source": {
     "url": "https://yuc.wiki/index/",
     "httpStatus": 200,
-    "retrievedAt": "2026-12-22T00:35:32+00:00",
-    "etag": "\"6b29aef3-95bc\"",
-    "lastModified": "Mon, 21 Dec 2026 22:57:55 GMT",
+    "retrievedAt": "2027-01-02T13:43:52+00:00",
+    "etag": "\"6b38b514-95bc\"",
+    "lastModified": "Sat, 02 Jan 2027 08:28:04 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
@@ -17,7 +17,7 @@
     "pageType": "index",
     "quarterCode": null,
     "rawHtmlPath": "raw/index.html",
-    "htmlSha256": "b7d07d83246c95336854caf7f16eb3eb66e093631c08cf6cb9b8c651df1cef64"
+    "htmlSha256": "0b090ccf95deff70bd93a7be7e3d671a854ac37116717105c48400a76670280f"
   },
   "title": "長門番堂\nYuc's Anime List",
   "metadata": [

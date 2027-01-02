@@ -4,9 +4,9 @@
   "source": {
     "url": "https://yuc.wiki/202304/",
     "httpStatus": 200,
-    "retrievedAt": "2026-12-09T11:20:26+00:00",
-    "etag": "\"6b186ec7-249d9\"",
-    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
+    "retrievedAt": "2027-01-02T13:43:20+00:00",
+    "etag": "\"6b38b514-249d9\"",
+    "lastModified": "Sat, 02 Jan 2027 08:28:04 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
@@ -17,7 +17,7 @@
     "pageType": "quarter",
     "quarterCode": "202304",
     "rawHtmlPath": "raw/202304.html",
-    "htmlSha256": "8d6ddcd361e2d192510c2f475d3a1fab2336c23db9e1c29632b9e044eb14c86a"
+    "htmlSha256": "bd3c05d70318c328b2aa3c20fc47fe7abe7404df4a66ca40f80f96b6170337a0"
   },
   "title": "2023年4月新番表",
   "metadata": [

@@ -4,9 +4,9 @@
   "source": {
     "url": "https://yuc.wiki/202410/",
     "httpStatus": 200,
-    "retrievedAt": "2026-12-09T11:20:32+00:00",
-    "etag": "\"6b186ec7-30bd2\"",
-    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
+    "retrievedAt": "2027-01-02T13:43:31+00:00",
+    "etag": "\"6b38b514-30bd2\"",
+    "lastModified": "Sat, 02 Jan 2027 08:28:04 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
@@ -17,7 +17,7 @@
     "pageType": "quarter",
     "quarterCode": "202410",
     "rawHtmlPath": "raw/202410.html",
-    "htmlSha256": "11e9e5edfceed119fb5cfefbd1e33f515a7b4074fcb37cf45d8d50f508166b72"
+    "htmlSha256": "288aeccbf3fc95e56a7c982e6f28d6cda00f0cfd501dbafccd6bde8f5f066a02"
   },
   "title": "2024年10月新番表",
   "metadata": [

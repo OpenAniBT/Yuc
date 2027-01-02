@@ -4,9 +4,9 @@
   "source": {
     "url": "https://yuc.wiki/202110/",
     "httpStatus": 200,
-    "retrievedAt": "2026-12-09T11:20:22+00:00",
-    "etag": "\"6b186ec7-1a801\"",
-    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
+    "retrievedAt": "2027-01-02T13:43:07+00:00",
+    "etag": "\"6b38b514-1a801\"",
+    "lastModified": "Sat, 02 Jan 2027 08:28:04 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
@@ -17,7 +17,7 @@
     "pageType": "quarter",
     "quarterCode": "202110",
     "rawHtmlPath": "raw/202110.html",
-    "htmlSha256": "af72015279629dc8fd9990adecc5b0ea37f4bb2316f864f21cdba98756d466c5"
+    "htmlSha256": "f31f6cdad5d824bba3edcfeddf85084f5f03361ff754eb213949e914933d9e92"
   },
   "title": "2021年10月新番表",
   "metadata": [

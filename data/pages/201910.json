@@ -4,9 +4,9 @@
   "source": {
     "url": "https://yuc.wiki/201910/",
     "httpStatus": 200,
-    "retrievedAt": "2026-12-09T11:20:18+00:00",
-    "etag": "\"6b186ec7-1b48f\"",
-    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
+    "retrievedAt": "2027-01-02T13:42:55+00:00",
+    "etag": "\"6b38b514-1b48f\"",
+    "lastModified": "Sat, 02 Jan 2027 08:28:04 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
@@ -17,7 +17,7 @@
     "pageType": "quarter",
     "quarterCode": "201910",
     "rawHtmlPath": "raw/201910.html",
-    "htmlSha256": "ab78389e7212c30d8d9dab562e390fcd5468e51873560dda802ffefcb471d9be"
+    "htmlSha256": "8bcff963d3d1c2ace7c2a0068a7b8105aaf2dd792ba14794a61dad8582db11c0"
   },
   "title": "2019年10月新番表",
   "metadata": [

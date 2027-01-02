@@ -4,9 +4,9 @@
   "source": {
     "url": "https://yuc.wiki/202507/",
     "httpStatus": 200,
-    "retrievedAt": "2026-12-09T11:20:34+00:00",
-    "etag": "\"6b186ec7-31492\"",
-    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
+    "retrievedAt": "2027-01-02T13:43:37+00:00",
+    "etag": "\"6b38b514-31492\"",
+    "lastModified": "Sat, 02 Jan 2027 08:28:04 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
@@ -17,7 +17,7 @@
     "pageType": "quarter",
     "quarterCode": "202507",
     "rawHtmlPath": "raw/202507.html",
-    "htmlSha256": "2c1b9f5ac711e320f650d163cb9364e4e8efe87c6e00d2c9a2db18fecfe1b5a8"
+    "htmlSha256": "65e97cb1a3cc7702fe08c38618385903282229367dd5230b16d7fd3fee5ddd0b"
   },
   "title": "2025年7月新番表",
   "metadata": [

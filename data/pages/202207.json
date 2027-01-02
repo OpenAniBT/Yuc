@@ -4,9 +4,9 @@
   "source": {
     "url": "https://yuc.wiki/202207/",
     "httpStatus": 200,
-    "retrievedAt": "2026-12-09T11:20:24+00:00",
-    "etag": "\"6b186ec7-251f1\"",
-    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
+    "retrievedAt": "2027-01-02T13:43:13+00:00",
+    "etag": "\"6b38b514-251f1\"",
+    "lastModified": "Sat, 02 Jan 2027 08:28:04 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
@@ -17,7 +17,7 @@
     "pageType": "quarter",
     "quarterCode": "202207",
     "rawHtmlPath": "raw/202207.html",
-    "htmlSha256": "4686fed292693723e89e3e28b0d6e7d4c3ae18d6db64ac61e17375ba0a928888"
+    "htmlSha256": "f5fb38f0ff0cac850dbcf6861453cfd84b28ad0da4f8590b89b59012f07051f5"
   },
   "title": "2022年7月新番表",
   "metadata": [

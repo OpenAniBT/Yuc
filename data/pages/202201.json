@@ -4,9 +4,9 @@
   "source": {
     "url": "https://yuc.wiki/202201/",
     "httpStatus": 200,
-    "retrievedAt": "2026-12-09T11:20:23+00:00",
-    "etag": "\"6b186ec7-174f9\"",
-    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
+    "retrievedAt": "2027-01-02T13:43:08+00:00",
+    "etag": "\"6b38b514-174f9\"",
+    "lastModified": "Sat, 02 Jan 2027 08:28:04 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
@@ -17,7 +17,7 @@
     "pageType": "quarter",
     "quarterCode": "202201",
     "rawHtmlPath": "raw/202201.html",
-    "htmlSha256": "ac7f87c17832835769ca720a9770671710cf12355d0c9821b7c9ee27366583ae"
+    "htmlSha256": "42cbcb56ebd15eb79f35b392dc6fe01ac868aca9df4757539a2914dda4c476bf"
   },
   "title": "2022年1月新番表",
   "metadata": [

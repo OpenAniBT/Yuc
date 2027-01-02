@@ -4,9 +4,9 @@
   "source": {
     "url": "https://yuc.wiki/202204/",
     "httpStatus": 200,
-    "retrievedAt": "2026-12-09T11:20:23+00:00",
-    "etag": "\"6b186ec7-1add9\"",
-    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
+    "retrievedAt": "2027-01-02T13:43:10+00:00",
+    "etag": "\"6b38b514-1add9\"",
+    "lastModified": "Sat, 02 Jan 2027 08:28:04 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
@@ -17,7 +17,7 @@
     "pageType": "quarter",
     "quarterCode": "202204",
     "rawHtmlPath": "raw/202204.html",
-    "htmlSha256": "14cae781cbabbdeeaa651b43cc79a313e1159f4eb7ad63e8902a2612b3c2eea4"
+    "htmlSha256": "74f4c21c20e863bfe5166762b20d36d613d23f625c472a9ef4cea1be5d8b1149"
   },
   "title": "2022年4月新番表",
   "metadata": [

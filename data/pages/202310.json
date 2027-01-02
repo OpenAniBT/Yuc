@@ -4,9 +4,9 @@
   "source": {
     "url": "https://yuc.wiki/202310/",
     "httpStatus": 200,
-    "retrievedAt": "2026-12-09T11:20:27+00:00",
-    "etag": "\"6b186ec7-364fb\"",
-    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
+    "retrievedAt": "2027-01-02T13:43:23+00:00",
+    "etag": "\"6b38b514-364fb\"",
+    "lastModified": "Sat, 02 Jan 2027 08:28:04 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
@@ -17,7 +17,7 @@
     "pageType": "quarter",
     "quarterCode": "202310",
     "rawHtmlPath": "raw/202310.html",
-    "htmlSha256": "782d1aba78e3b822ae3fe551afbea70e6d081be1a6d3248b68c0e5bc5df4bd4e"
+    "htmlSha256": "153a429e2ff53c22656790d3ef9ee9e66087607024dfcea093f6cac3d420a59f"
   },
   "title": "2023年10月新番表",
   "metadata": [

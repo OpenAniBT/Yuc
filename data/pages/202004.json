@@ -4,9 +4,9 @@
   "source": {
     "url": "https://yuc.wiki/202004/",
     "httpStatus": 200,
-    "retrievedAt": "2026-12-09T11:20:19+00:00",
-    "etag": "\"6b186ec7-1ae10\"",
-    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
+    "retrievedAt": "2027-01-02T13:42:58+00:00",
+    "etag": "\"6b38b512-1ae10\"",
+    "lastModified": "Sat, 02 Jan 2027 08:28:02 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
@@ -17,7 +17,7 @@
     "pageType": "quarter",
     "quarterCode": "202004",
     "rawHtmlPath": "raw/202004.html",
-    "htmlSha256": "335c8f798215c2428e0438196811c05ee97fe15e72e3341b84d0d8c26cf0d1a9"
+    "htmlSha256": "0f85823064fe1091041c5ce836bc37621fb1e4d800078d9818509fc4f38ec1dc"
   },
   "title": "2020年4月新番表",
   "metadata": [

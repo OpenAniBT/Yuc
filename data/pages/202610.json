@@ -4,9 +4,9 @@
   "source": {
     "url": "https://yuc.wiki/202610/",
     "httpStatus": 200,
-    "retrievedAt": "2026-12-30T06:23:49+00:00",
-    "etag": "\"6b349e1d-2ebef\"",
-    "lastModified": "Wed, 30 Dec 2026 06:01:01 GMT",
+    "retrievedAt": "2027-01-02T13:43:47+00:00",
+    "etag": "\"6b38b514-2ebef\"",
+    "lastModified": "Sat, 02 Jan 2027 08:28:04 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
@@ -17,7 +17,7 @@
     "pageType": "quarter",
     "quarterCode": "202610",
     "rawHtmlPath": "raw/202610.html",
-    "htmlSha256": "6600ec46a1146fed4efbe7270d8b788ab37cd0ab8c2b304066be1f31f9386529"
+    "htmlSha256": "fb24d8372579f9081b46f4d1901531d1510289132c31d87a799cece1f9640f68"
   },
   "title": "2026年10月新番表",
   "metadata": [

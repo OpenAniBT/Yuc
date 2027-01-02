@@ -4,9 +4,9 @@
   "source": {
     "url": "https://yuc.wiki/202501/",
     "httpStatus": 200,
-    "retrievedAt": "2026-12-09T11:20:33+00:00",
-    "etag": "\"6b186ec7-29a8b\"",
-    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
+    "retrievedAt": "2027-01-02T13:43:33+00:00",
+    "etag": "\"6b38b514-29a8b\"",
+    "lastModified": "Sat, 02 Jan 2027 08:28:04 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
@@ -17,7 +17,7 @@
     "pageType": "quarter",
     "quarterCode": "202501",
     "rawHtmlPath": "raw/202501.html",
-    "htmlSha256": "d295852ab9d590543f52862c2b9b750acb33816a40c1f8453dbb3efac989deab"
+    "htmlSha256": "18e50b5214d55befa3c42d496572a5f556b81d01459effbb60a459ca38717301"
   },
   "title": "2025年1月新番表",
   "metadata": [

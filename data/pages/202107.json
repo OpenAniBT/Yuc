@@ -4,9 +4,9 @@
   "source": {
     "url": "https://yuc.wiki/202107/",
     "httpStatus": 200,
-    "retrievedAt": "2026-12-09T11:20:22+00:00",
-    "etag": "\"6b186ec7-16116\"",
-    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
+    "retrievedAt": "2027-01-02T13:43:05+00:00",
+    "etag": "\"6b38b514-16116\"",
+    "lastModified": "Sat, 02 Jan 2027 08:28:04 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
@@ -17,7 +17,7 @@
     "pageType": "quarter",
     "quarterCode": "202107",
     "rawHtmlPath": "raw/202107.html",
-    "htmlSha256": "9eff548897a31ef2777c5dc7aeb37dcb4fd762ba77ffbe1f117cceb9d93ff0fa"
+    "htmlSha256": "b886856c7d306cf17fcf980faea32a046ff7142aeb32ed8fdcfb1691e944d92f"
   },
   "title": "2021年7月新番表",
   "metadata": [

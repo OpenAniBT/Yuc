@@ -4,9 +4,9 @@
   "source": {
     "url": "https://yuc.wiki/202301/",
     "httpStatus": 200,
-    "retrievedAt": "2026-12-09T11:20:25+00:00",
-    "etag": "\"6b186ec7-2cd13\"",
-    "lastModified": "Tue, 08 Dec 2026 20:55:35 GMT",
+    "retrievedAt": "2027-01-02T13:43:18+00:00",
+    "etag": "\"6b38b514-2cd13\"",
+    "lastModified": "Sat, 02 Jan 2027 08:28:04 GMT",
     "contentType": "text/html; charset=utf-8",
     "transport": {
       "tlsVerified": true,
@@ -17,7 +17,7 @@
     "pageType": "quarter",
     "quarterCode": "202301",
     "rawHtmlPath": "raw/202301.html",
-    "htmlSha256": "fe3a9901cc760d5b09b3dc730228fc16220930e3fae2f3fee45dc7fdc30a6aa3"
+    "htmlSha256": "f3873166dd16412d9670248fbe45c82bcc5f42f1169f3228493d777d03278129"
   },
   "title": "2023年1月新番表",
   "metadata": [
